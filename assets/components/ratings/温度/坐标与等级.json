@@ -6,21 +6,21 @@
   },
   "slice": {
     "x": 462,
-    "y": 138,
+    "y": 108,
     "width": 16,
-    "height": 102
+    "height": 114
   },
   "scale4x": {
     "x": 1848,
-    "y": 552,
+    "y": 432,
     "width": 64,
-    "height": 408
+    "height": 456
   },
   "track": {
     "x": 466,
-    "y": 140,
+    "y": 110,
     "width": 8,
-    "height": 98,
+    "height": 110,
     "opacity": 0.78
   },
   "order": "top to bottom",
@@ -30,71 +30,107 @@
       "label": "热",
       "file": "state-01-hot.png",
       "highlight_file": "highlight-state-01-hot.png",
-      "segmentTopY": 140.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#F45C5C"
+      "segmentTopY": 110,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#F87171",
+      "name": "热",
+      "stateColor": "#DC2626",
+      "graphColor": "#F87171",
+      "colorKey": "hot"
     },
     {
       "id": 2,
       "label": "暖",
       "file": "state-02-warm.png",
       "highlight_file": "highlight-state-02-warm.png",
-      "segmentTopY": 154.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#FF944D"
+      "segmentTopY": 125.71428571428571,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#FB923C",
+      "name": "暖",
+      "stateColor": "#EA580C",
+      "graphColor": "#FB923C",
+      "colorKey": "warm"
     },
     {
       "id": 3,
       "label": "微暖",
       "file": "state-03-slightly-warm.png",
       "highlight_file": "highlight-state-03-slightly-warm.png",
-      "segmentTopY": 168.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#E8BE43"
+      "segmentTopY": 141.42857142857142,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#FACC15",
+      "name": "稍暖",
+      "stateColor": "#CA8A04",
+      "graphColor": "#FACC15",
+      "colorKey": "slightlyWarm"
     },
     {
       "id": 4,
       "label": "中性",
       "file": "state-04-neutral.png",
       "highlight_file": "highlight-state-04-neutral.png",
-      "segmentTopY": 182.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#68D991"
+      "segmentTopY": 157.14285714285714,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#4ADE80",
+      "name": "中性",
+      "stateColor": "#16A34A",
+      "graphColor": "#4ADE80",
+      "colorKey": "neutral"
     },
     {
       "id": 5,
       "label": "微凉",
       "file": "state-05-slightly-cool.png",
       "highlight_file": "highlight-state-05-slightly-cool.png",
-      "segmentTopY": 196.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#50CEE2"
+      "segmentTopY": 172.85714285714286,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#22D3EE",
+      "name": "稍凉",
+      "stateColor": "#0891B2",
+      "graphColor": "#22D3EE",
+      "colorKey": "slightlyCool"
     },
     {
       "id": 6,
       "label": "凉",
       "file": "state-06-cool.png",
       "highlight_file": "highlight-state-06-cool.png",
-      "segmentTopY": 210.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#59ADF0"
+      "segmentTopY": 188.57142857142856,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#38BDF8",
+      "name": "凉",
+      "stateColor": "#0284C7",
+      "graphColor": "#38BDF8",
+      "colorKey": "cool"
     },
     {
       "id": 7,
       "label": "冷",
       "file": "state-07-cold.png",
       "highlight_file": "highlight-state-07-cold.png",
-      "segmentTopY": 224.0,
-      "segmentHeight": 14.0,
-      "highlightColor": "#6C8EF6"
+      "segmentTopY": 204.28571428571428,
+      "segmentHeight": 15.714285714285714,
+      "highlightColor": "#60A5FA",
+      "name": "冷",
+      "stateColor": "#1D4ED8",
+      "graphColor": "#60A5FA",
+      "colorKey": "cold"
     }
   ],
   "active_highlight": {
-    "x": 464.5,
-    "width": 11,
-    "colorRule": "solid bright tint",
-    "outerCornerRadius": 5.5,
-    "shoulderHeight": 3
+    "x": 464,
+    "width": 12,
+    "colorRule": "exact graph color from current palette; inactive segments use state color at78%",
+    "outerCornerRadius": 6,
+    "shoulderHeight": 3,
+    "note": "Slight horizontal expansion only:0.5px per side;8px neck, colors and vertical geometry preserved."
   },
-  "style": "flat / solid highlight / inactive alpha .78"
+  "style": "flat / solid highlight / inactive alpha .78",
+  "motionOrigin": [
+    470,
+    165
+  ],
+  "visibleBottom": 220,
+  "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+  "colorReference": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources"
 }

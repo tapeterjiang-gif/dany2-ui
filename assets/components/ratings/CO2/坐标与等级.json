@@ -6,21 +6,21 @@
   },
   "slice": {
     "x": 462,
-    "y": 138,
+    "y": 108,
     "width": 16,
-    "height": 102
+    "height": 114
   },
   "scale4x": {
     "x": 1848,
-    "y": 552,
+    "y": 432,
     "width": 64,
-    "height": 408
+    "height": 456
   },
   "track": {
     "x": 466,
-    "y": 140,
+    "y": 110,
     "width": 8,
-    "height": 98,
+    "height": 110,
     "opacity": 0.78
   },
   "order": "top to bottom",
@@ -30,35 +30,56 @@
       "label": "差",
       "file": "state-01-poor.png",
       "highlight_file": "highlight-state-01-poor.png",
-      "segmentTopY": 140.0,
-      "segmentHeight": 32.666666666666664,
-      "highlightColor": "#FF944D"
+      "segmentTopY": 110,
+      "segmentHeight": 36.666666666666664,
+      "highlightColor": "#FB923C",
+      "name": "差",
+      "stateColor": "#EA580C",
+      "graphColor": "#FB923C",
+      "colorKey": "poor"
     },
     {
       "id": 2,
       "label": "中等",
       "file": "state-02-moderate.png",
       "highlight_file": "highlight-state-02-moderate.png",
-      "segmentTopY": 172.66666666666666,
-      "segmentHeight": 32.666666666666664,
-      "highlightColor": "#A5D83C"
+      "segmentTopY": 146.66666666666666,
+      "segmentHeight": 36.666666666666664,
+      "highlightColor": "#DAD621",
+      "name": "中等",
+      "stateColor": "#A59408",
+      "graphColor": "#DAD621",
+      "colorKey": "moderate"
     },
     {
       "id": 3,
       "label": "好",
       "file": "state-03-good.png",
       "highlight_file": "highlight-state-03-good.png",
-      "segmentTopY": 205.33333333333331,
-      "segmentHeight": 32.666666666666664,
-      "highlightColor": "#68D991"
+      "segmentTopY": 183.33333333333331,
+      "segmentHeight": 36.666666666666664,
+      "highlightColor": "#4ADE80",
+      "name": "好",
+      "stateColor": "#16A34A",
+      "graphColor": "#4ADE80",
+      "colorKey": "good"
     }
   ],
   "active_highlight": {
-    "x": 464.5,
-    "width": 11,
-    "colorRule": "solid bright tint",
-    "outerCornerRadius": 5.5,
-    "shoulderHeight": 3
+    "x": 464,
+    "width": 12,
+    "colorRule": "exact graph color from current palette; inactive segments use state color at78%",
+    "outerCornerRadius": 6,
+    "shoulderHeight": 3,
+    "note": "Slight horizontal expansion only:0.5px per side;8px neck, colors and vertical geometry preserved."
   },
-  "style": "flat / solid highlight / inactive alpha .78"
+  "style": "flat / solid highlight / inactive alpha .78",
+  "motionOrigin": [
+    470,
+    165
+  ],
+  "visibleBottom": 220,
+  "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+  "colorReference": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+  "colorVersion": "2026-11-29-reference-update2"
 }

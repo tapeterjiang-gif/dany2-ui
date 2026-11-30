@@ -1,0 +1,32 @@
+[
+  {
+    "file": "NotoSansCJKsc-Regular.otf",
+    "version": "2.004",
+    "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+    "license": "SIL OFL 1.1",
+    "source": "https://github.com/notofonts/noto-cjk",
+    "instance_axes": null
+  },
+  {
+    "file": "Roboto-Regular.ttf",
+    "version": "3.015",
+    "sha256": "1021f0cd099b92bed1bbe5e1b81098d8c1f617fca38c63e0f7f4dec8f7f6fc75",
+    "license": "SIL OFL 1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/roboto",
+    "instance_axes": {
+      "wght": 400,
+      "wdth": 100
+    }
+  },
+  {
+    "file": "Roboto-SemiBold.ttf",
+    "version": "3.015",
+    "sha256": "fd0fb1067f7620c0522dcaee63b36328c18d59923ac13cdee0f0e3ae2a04efbb",
+    "license": "SIL OFL 1.1",
+    "source": "https://github.com/google/fonts/tree/main/ofl/roboto",
+    "instance_axes": {
+      "wght": 600,
+      "wdth": 100
+    }
+  }
+]

@@ -2,14 +2,9 @@
 #pragma once
 
 #define DANY2_STATUS_TIME_PX 28
-#define DANY2_READING_VALUE_PX 124
-#define DANY2_PM_VALUE_MAX_PX 124
-#define DANY2_PM_VALUE_MIN_PX 92
-#define DANY2_PM_SEPARATOR_RATIO 0.55f
-/* PM2.5 and PM10 use the same adaptive size; see pm-text-layout.js. */
+/* PM2.5 and PM10 each use an independent single-value page. */
 #define DANY2_READING_TITLE_PX 30
 #define DANY2_CO2_TITLE_PX 30
-#define DANY2_CO2_TITLE_SUBSCRIPT_PX 26
 #define DANY2_UNIT_TEMPERATURE_PX 48
 #define DANY2_UNIT_HUMIDITY_PX 48
 #define DANY2_UNIT_CO2_PX 42
@@ -20,10 +15,13 @@
 #define DANY2_MATTER_PAIRING_CODE_PX 22
 #define DANY2_MATTER_BODY_EN_PX 22
 #define DANY2_MATTER_BODY_ZH_PX 22
-#define DANY2_QINGPING_BODY_EN_PX 22
-#define DANY2_QINGPING_BODY_ZH_PX 20
-#define DANY2_POWER_BODY_EN_PX 22
-#define DANY2_POWER_BODY_ZH_PX 18
+#define DANY2_QINGPING_BODY_EN_PX 30
+#define DANY2_QINGPING_BODY_ZH_PX 26
 
-/* All font sizes are integer px. PM slash uses ceil(number_px * 0.55). */
-#define DANY2_PM_SEPARATOR_PX(number_px) (((number_px) * 55 + 99) / 100)
+/* All font sizes are integer px. PM pages each use a single reading. */
+
+
+/* Count integer digits only. Baseline follows visible glyph bottom y220. */
+#define DANY2_READING_VALUE_1_2_PX 168
+#define DANY2_READING_VALUE_3_PX 160
+#define DANY2_READING_VALUE_4_PLUS_PX 140

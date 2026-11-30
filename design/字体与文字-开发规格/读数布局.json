@@ -4,89 +4,90 @@
     410
   ],
   "title": {
-    "x": 28,
-    "baseline": 117,
+    "x": "same as unitX, after measurement",
+    "baseline": "140 + (maxGlyphY + minGlyphY) * size / (2 * unitsPerEm)",
     "size": 30,
-    "weight": 600
+    "weight": 600,
+    "referencePositions": {
+      "temperature": 348,
+      "humidity": 223,
+      "co2": 297,
+      "pm25": 297,
+      "pm10": 297
+    },
+    "textOnlyMetrics": [
+      "co2",
+      "pm25",
+      "pm10"
+    ],
+    "visibleCenterY": 140,
+    "iconOpticalOffsetY": -6
   },
   "reading": {
     "x": 26,
-    "baseline": 238,
-    "size": 124,
-    "tracking": -6.888889,
-    "weight": 600
+    "baseline": "220 + minGlyphY * fontSize / unitsPerEm",
+    "size": "1–2 integer digits:168; 3:160; 4+:140; reduce only on measured overflow",
+    "tracking": "-6*fontSize/108",
+    "weight": 600,
+    "visibleBottom": 220,
+    "digitCountRule": "Ignore sign and fractional part"
   },
   "units": {
     "temperature": {
-      "x": 266,
-      "baseline": 238,
+      "x": 348,
+      "baseline": 210,
       "size": 48
     },
     "humidity": {
-      "x": 176,
-      "baseline": 238,
+      "x": 223,
+      "baseline": 210,
       "size": 48
     },
     "co2": {
-      "x": 309,
-      "baseline": 238,
+      "x": 297,
+      "baseline": 210,
       "size": 42
     },
-    "pm": {
-      "x": "dynamic",
-      "baseline": 238,
+    "pm25": {
+      "x": 297,
+      "baseline": 210,
+      "size": 42
+    },
+    "pm10": {
+      "x": 297,
+      "baseline": 210,
       "size": 42
     }
   },
   "rating": {
     "slice": [
       462,
-      138,
+      108,
       16,
-      102
+      114
     ],
     "track": [
       466,
-      140,
+      110,
       8,
-      98
+      110
     ],
     "motionOrigin": [
       470,
-      189
+      165
     ],
-    "activeHighlightX": 464.5,
-    "activeHighlightWidth": 11,
+    "activeHighlightX": 464,
+    "activeHighlightWidth": 12,
     "style": "flat",
-    "inactiveOpacity": 0.78
+    "inactiveOpacity": 0.78,
+    "visibleBottom": 220,
+    "colorRoles": {
+      "base": "state, alpha.78",
+      "selected": "graph, exact hex",
+      "source": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources"
+    }
   },
-  "pm": {
-    "left": 16,
-    "baseline": 238,
-    "rightLimit": 458,
-    "sizes": [
-      124,
-      108,
-      92
-    ],
-    "slashRatio": 0.55,
-    "gaps": [
-      3,
-      3,
-      3
-    ],
-    "slashSizes": [
-      69,
-      60,
-      51
-    ]
-  },
-  "runtime": "Reference single-value coordinates use baseline238. Measure dynamic single values and place units with at least14px gap. PM uses supplied layout function and endX<=458; never overlap rating at x464.5.",
-  "co2Subscript": {
-    "x": 69,
-    "baseline": 123,
-    "size": 26
-  },
+  "runtime": "Readings and rating track share visible bottom220. Text title visible center140; temperature/humidity icons optically raised6px, canvas y116 and visible center134. Units baseline210 and title/icon x equals unit x.",
   "fontSizeRule": "integer pixels, ceil computed sizes",
   "status": {
     "visibleCenterY": 22,
@@ -96,12 +97,13 @@
       "size": 28
     },
     "paginationCenters": [
-      169,
-      187,
-      205,
-      223,
-      241,
-      259
+      160,
+      178,
+      196,
+      214,
+      232,
+      250,
+      268
     ],
     "paginationY": 22,
     "paginationPitch": 18,
@@ -112,5 +114,50 @@
       "height": 16,
       "showWhen": "charging"
     }
-  }
+  },
+  "co2Title": {
+    "text": "CO2",
+    "x": 297,
+    "baseline": 150.67138671875,
+    "size": 30,
+    "weight": 600,
+    "subscript": false,
+    "visibleCenterY": 140
+  },
+  "titleIcons": {
+    "temperature": {
+      "metric": "temperature",
+      "file": "temperature-icon.png",
+      "x": 348,
+      "y": 116,
+      "width": 36,
+      "height": 36,
+      "alignment": "same x anchor as unit; update x when unit moves",
+      "color": "#FFFFFF",
+      "meaning": "temperature",
+      "visibleCenterY": 134,
+      "opticalOffsetY": -6
+    },
+    "humidity": {
+      "metric": "humidity",
+      "file": "humidity-icon.png",
+      "x": 223,
+      "y": 116,
+      "width": 36,
+      "height": 36,
+      "alignment": "same x anchor as unit; update x when unit moves",
+      "color": "#FFFFFF",
+      "meaning": "relative humidity; droplet and three vertical steam lines",
+      "visibleCenterY": 134,
+      "opticalOffsetY": -6
+    }
+  },
+  "co2Example": {
+    "value": 865,
+    "fontSize": 160,
+    "unitX": 297,
+    "state": "good",
+    "visibleBottom": 220
+  },
+  "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html"
 }

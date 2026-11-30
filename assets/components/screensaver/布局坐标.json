@@ -302,7 +302,7 @@
     ],
     "linecap": "butt",
     "opacity": 0.72,
-    "color": "mean grade color mixed with 16% white",
+    "color": "exact graph color of mean grade, no extra white tint; opacity.72",
     "outline": false,
     "numericLabels": false
   },
@@ -340,5 +340,10 @@
     "pauseDuring": "active configuration, pairing or clear-settings operations",
     "wake": "top touch-bar interaction returns to previous reading page"
   },
-  "reference": "https://tapeterjiang-gif.github.io/environment_rating/design.html"
+  "reference": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+  "colorStandard": {
+    "source": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+    "roles": "graph colors for bars, mean lines and colored icons; white readings unchanged",
+    "version": "2026-11-29-reference-update2"
+  }
 }

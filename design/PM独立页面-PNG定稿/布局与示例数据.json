@@ -1,0 +1,248 @@
+{
+  "canvas": [
+    502,
+    410
+  ],
+  "pages": [
+    {
+      "key": "pm25",
+      "name": "PM2.5",
+      "value": 999,
+      "average": 10,
+      "unitX": 297,
+      "range": [
+        0,
+        999
+      ],
+      "title": {
+        "x": 297,
+        "baseline": 150.67138671875,
+        "size": 30,
+        "visibleCenterY": 140
+      },
+      "reading": {
+        "x": 26,
+        "baseline": 219.140625,
+        "size": 160,
+        "tracking": -8.88888888888889,
+        "visibleBottom": 220,
+        "integerDigits": 3
+      },
+      "unit": {
+        "x": 297,
+        "baseline": 210,
+        "size": 42
+      },
+      "thresholds": [
+        5,
+        15,
+        50,
+        90,
+        140
+      ],
+      "colors": [
+        "#4ADE80",
+        "#A3E635",
+        "#DAD621",
+        "#FB923C",
+        "#F87171",
+        "#C084FC"
+      ],
+      "history": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        10,
+        12,
+        14,
+        16,
+        20,
+        22,
+        18,
+        15,
+        12,
+        10,
+        8,
+        6,
+        5,
+        4,
+        6,
+        8,
+        12,
+        10
+      ],
+      "chart": {
+        "baseline": 394,
+        "barWidth": 13,
+        "barStep": 18,
+        "topRadius": 3,
+        "averageCount": 1
+      },
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "grade": 5,
+        "visibleBottom": 220,
+        "trackX": 466,
+        "trackWidth": 8,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources"
+      },
+      "stateColors": [
+        "#16A34A",
+        "#65A30D",
+        "#A59408",
+        "#EA580C",
+        "#DC2626",
+        "#7E22CE"
+      ],
+      "graphColors": [
+        "#4ADE80",
+        "#A3E635",
+        "#DAD621",
+        "#FB923C",
+        "#F87171",
+        "#C084FC"
+      ],
+      "colorsRole": "graph"
+    },
+    {
+      "key": "pm10",
+      "name": "PM10",
+      "value": 999,
+      "average": 24,
+      "unitX": 297,
+      "range": [
+        0,
+        999
+      ],
+      "title": {
+        "x": 297,
+        "baseline": 150.6640625,
+        "size": 30,
+        "visibleCenterY": 140
+      },
+      "reading": {
+        "x": 26,
+        "baseline": 219.140625,
+        "size": 160,
+        "tracking": -8.88888888888889,
+        "visibleBottom": 220,
+        "integerDigits": 3
+      },
+      "unit": {
+        "x": 297,
+        "baseline": 210,
+        "size": 42
+      },
+      "thresholds": [
+        15,
+        45,
+        120,
+        195,
+        270
+      ],
+      "colors": [
+        "#4ADE80",
+        "#A3E635",
+        "#DAD621",
+        "#FB923C",
+        "#F87171",
+        "#C084FC"
+      ],
+      "history": [
+        8,
+        10,
+        12,
+        16,
+        20,
+        24,
+        28,
+        32,
+        40,
+        44,
+        48,
+        46,
+        38,
+        30,
+        24,
+        20,
+        16,
+        12,
+        10,
+        12,
+        16,
+        20,
+        24,
+        28
+      ],
+      "chart": {
+        "baseline": 394,
+        "barWidth": 13,
+        "barStep": 18,
+        "topRadius": 3,
+        "averageCount": 1
+      },
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "grade": 5,
+        "visibleBottom": 220,
+        "trackX": 466,
+        "trackWidth": 8,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources"
+      },
+      "stateColors": [
+        "#16A34A",
+        "#65A30D",
+        "#A59408",
+        "#EA580C",
+        "#DC2626",
+        "#7E22CE"
+      ],
+      "graphColors": [
+        "#4ADE80",
+        "#A3E635",
+        "#DAD621",
+        "#FB923C",
+        "#F87171",
+        "#C084FC"
+      ],
+      "colorsRole": "graph"
+    }
+  ],
+  "readingRules": {
+    "integerDigits": "Exclude sign, decimal point and fractional part.",
+    "sizes": {
+      "3": 160,
+      "1-2": 168,
+      "4+": 140
+    },
+    "fit": "Measure number and unit; reduce size by integer pixels only if endX exceeds458.",
+    "visibleBottom": 220,
+    "baselineFormula": "220 + minGlyphY * fontSize / fontUnitsPerEm",
+    "unitBaseline": 210
+  },
+  "titleRow": {
+    "visibleCenterY": 140,
+    "iconCanvasTop": 122,
+    "iconSize": 36,
+    "textSize": 30,
+    "textBaselineFormula": "140 + (maxGlyphY + minGlyphY) * fontSize / (2 * fontUnitsPerEm)",
+    "alignment": "visible alpha/glyph bounds, not nominal canvas or baseline"
+  },
+  "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+  "colorVersion": "2026-11-29-reference-update2"
+}

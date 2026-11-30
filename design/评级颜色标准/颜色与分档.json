@@ -1,0 +1,229 @@
+{
+  "version": "2026-11-29-reference-update2",
+  "source": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+  "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+  "sourceSha256": "7b0f8a35443296b73fc05bfb75e917f8e71a56cc8082e737d48ef18d39aac203",
+  "roles": {
+    "state": "Inactive rating segments at78% opacity; semantic swatches.",
+    "graph": "Bars, mean lines, selected rating segment and colored screensaver icons. Use exact hex without extra white tint.",
+    "background": "Light UI label background; not used on the black measurement screens.",
+    "label": "Text on the corresponding light label background; measurement readouts remain white."
+  },
+  "defaults": {
+    "pm": "EEA",
+    "humidity": "UBA annual 40..60%RH, three levels",
+    "co2": "UBA three ventilation levels",
+    "temperature": "PMV seven levels"
+  },
+  "groups": {
+    "pmv": {
+      "levels": [
+        {
+          "key": "cold",
+          "name": "冷",
+          "state": "#1D4ED8",
+          "background": "#DBEAFE",
+          "graph": "#60A5FA",
+          "label": "#1E3A8A"
+        },
+        {
+          "key": "cool",
+          "name": "凉",
+          "state": "#0284C7",
+          "background": "#E0F2FE",
+          "graph": "#38BDF8",
+          "label": "#0C4A6E"
+        },
+        {
+          "key": "slightlyCool",
+          "name": "稍凉",
+          "state": "#0891B2",
+          "background": "#CFFAFE",
+          "graph": "#22D3EE",
+          "label": "#155E75"
+        },
+        {
+          "key": "neutral",
+          "name": "中性",
+          "state": "#16A34A",
+          "background": "#DCFCE7",
+          "graph": "#4ADE80",
+          "label": "#14532D"
+        },
+        {
+          "key": "slightlyWarm",
+          "name": "稍暖",
+          "state": "#CA8A04",
+          "background": "#FEF9C3",
+          "graph": "#FACC15",
+          "label": "#713F12"
+        },
+        {
+          "key": "warm",
+          "name": "暖",
+          "state": "#EA580C",
+          "background": "#FFEDD5",
+          "graph": "#FB923C",
+          "label": "#7C2D12"
+        },
+        {
+          "key": "hot",
+          "name": "热",
+          "state": "#DC2626",
+          "background": "#FEE2E2",
+          "graph": "#F87171",
+          "label": "#7F1D1D"
+        }
+      ]
+    },
+    "humidity": {
+      "levels": [
+        {
+          "key": "dry",
+          "name": "偏干",
+          "state": "#D97706",
+          "background": "#FEF3C7",
+          "graph": "#FBBF24",
+          "label": "#78350F"
+        },
+        {
+          "key": "comfortable",
+          "name": "适宜",
+          "state": "#16A34A",
+          "background": "#DCFCE7",
+          "graph": "#4ADE80",
+          "label": "#14532D"
+        },
+        {
+          "key": "wet",
+          "name": "偏湿",
+          "state": "#1D4ED8",
+          "background": "#DBEAFE",
+          "graph": "#60A5FA",
+          "label": "#1E3A8A"
+        }
+      ]
+    },
+    "co2": {
+      "levels": [
+        {
+          "key": "good",
+          "name": "好",
+          "state": "#16A34A",
+          "background": "#DCFCE7",
+          "graph": "#4ADE80",
+          "label": "#14532D"
+        },
+        {
+          "key": "moderate",
+          "name": "中等",
+          "state": "#A59408",
+          "background": "#F7FBC6",
+          "graph": "#DAD621",
+          "label": "#5B4713"
+        },
+        {
+          "key": "poor",
+          "name": "差",
+          "state": "#EA580C",
+          "background": "#FFEDD5",
+          "graph": "#FB923C",
+          "label": "#7C2D12"
+        }
+      ]
+    },
+    "particulate": {
+      "levels": [
+        {
+          "key": "good",
+          "name": "好",
+          "state": "#16A34A",
+          "background": "#DCFCE7",
+          "graph": "#4ADE80",
+          "label": "#14532D"
+        },
+        {
+          "key": "fair",
+          "name": "尚可",
+          "state": "#65A30D",
+          "background": "#ECFCCB",
+          "graph": "#A3E635",
+          "label": "#365314"
+        },
+        {
+          "key": "moderate",
+          "name": "中等",
+          "state": "#A59408",
+          "background": "#F7FBC6",
+          "graph": "#DAD621",
+          "label": "#5B4713"
+        },
+        {
+          "key": "poor",
+          "name": "差",
+          "state": "#EA580C",
+          "background": "#FFEDD5",
+          "graph": "#FB923C",
+          "label": "#7C2D12"
+        },
+        {
+          "key": "veryPoor",
+          "name": "很差",
+          "state": "#DC2626",
+          "background": "#FEE2E2",
+          "graph": "#F87171",
+          "label": "#7F1D1D"
+        },
+        {
+          "key": "extreme",
+          "name": "极差",
+          "state": "#7E22CE",
+          "background": "#F3E8FF",
+          "graph": "#C084FC",
+          "label": "#581C87"
+        }
+      ]
+    }
+  },
+  "unknown": {
+    "state": "#64748B",
+    "background": "#F1F5F9",
+    "graph": "#94A3B8",
+    "label": "#334155"
+  },
+  "thresholds": {
+    "pm25": [
+      5,
+      15,
+      50,
+      90,
+      140
+    ],
+    "pm10": [
+      15,
+      45,
+      120,
+      195,
+      270
+    ],
+    "co2": {
+      "good": "<1000",
+      "moderate": "1000..2000 inclusive",
+      "poor": ">2000"
+    },
+    "humidity": {
+      "dry": "<40",
+      "comfortable": "40..60 inclusive",
+      "wet": ">60"
+    },
+    "pmv": [
+      -2.5,
+      -1.5,
+      -0.5,
+      0.5,
+      1.5,
+      2.5
+    ]
+  },
+  "previousSourceSha256": "6e1d0d698b466f8402140d5a1465464bda422200cc8027d141cc87a1fb71b738"
+}

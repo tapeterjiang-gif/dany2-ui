@@ -1,6 +1,7 @@
 const fs = require('fs');
 const { Resvg } = require('@resvg/resvg-js');
 const root = __dirname;
+const {color: gradeColor, data: colorStandard} = require('./rating-colors.js');
 const assetRoot = __dirname;
 const fontkit = require('fontkit');
 const {layoutReading} = require('./读数布局.js');
@@ -8,13 +9,13 @@ const faceRegular = fontkit.openSync(root + '/字体/Roboto-Regular.ttf');
 const faceSemiBold = fontkit.openSync(root + '/字体/Roboto-SemiBold.ttf');
 function measure(value,size,weight,tracking){const face=weight===600?faceSemiBold:faceRegular;const run=face.layout(value);return run.positions.reduce((sum,p)=>sum+p.xAdvance,0)/face.unitsPerEm*size+Math.max(0,Array.from(value).length-1)*tracking;}
 
-const out = root + '/预览';
+const out = process.env.DANY2_SCREENSAVER_OUT || root + '/预览';
 fs.mkdirSync(out, {recursive: true});
 const fontFiles = ['Roboto-Regular.ttf', 'Roboto-SemiBold.ttf'].map(name => root + '/字体/' + name);
 function text(value, x, y, size, color = '#FFFFFF', weight = 400, anchor = 'start', extra = '') {
   return `<text x="${x}" y="${y}" font-family="Roboto" font-size="${size}" font-weight="${weight}" fill="${color}" text-anchor="${anchor}" ${extra}>${value}</text>`;
 }
-// 36×36 transparent icon tile; tint with the current reading grade color.
+// 36×40 transparent icon tile; tint with the current reading grade color.
 function existingMetricIcon(kind,x,y,color) {
   if(kind==='humidity'){
     const drop='M16 9C14 12.6 10 17.7 10 22a6 6 0 0 0 12 0C22 17.7 18 12.6 16 9Z';
@@ -53,38 +54,36 @@ function metricIcon(kind,x,y,color) {
 
 }
 
-const grade = { good: '#16A34A', fair: '#65A30D', moderate: '#CA8A04', wet: '#1D4ED8' };
 const rows = [
-  { name: 'TEMP', value: '24.6', unit: '°C', unitX: 293, identity: '#F97316', state: 'Neutral', mix: [['good', 20], ['moderate', 4]] },
-  { name: 'RH', value: '56', unit: '%RH', unitX: 262, identity: '#0891B2', state: 'Comfort', mix: [['good', 23], ['wet', 1]] },
-  { name: 'PM2.5', value: '26', unit: 'μg/m³', unitX: 262, identity: '#667A83', state: 'Moderate', mix: [['moderate', 24]] },
-  { name: 'PM10', value: '17', unit: 'μg/m³', unitX: 262, identity: '#9A7958', state: 'Fair', mix: [['good', 8], ['fair', 16]] },
-  { name: 'CO₂', value: '2168', unit: 'ppm', unitX: 282, identity: '#15803D', state: 'Poor', mix: [['good', 18], ['fair', 6]] }
+  {metric:'temperature',value:'24.6',unit:'°C'},
+  {metric:'humidity',value:'56',unit:'%RH'},
+  {metric:'pm25',value:'26',unit:'μg/m³'},
+  {metric:'pm10',value:'17',unit:'μg/m³'},
+  {metric:'co2',value:'2168',unit:'ppm'}
 ];
-function tint(color, amount) {
-  return '#' + color.slice(1).match(/../g).map(channel => Math.round(parseInt(channel, 16) * (1 - amount) + 255 * amount).toString(16).padStart(2, '0')).join('');
-}
+const valueOverrides = JSON.parse(process.env.DANY2_SCREENSAVER_VALUES || '{}');
+rows.forEach(row=>{if(valueOverrides[row.metric]!==undefined)row.value=String(valueOverrides[row.metric]);});
 function interpolate(values, hour) {
   const position = hour * (values.length - 1) / 23;
   const index = Math.floor(position);
   return values[index] + (values[Math.min(index + 1, values.length - 1)] - values[index]) * (position - index);
 }
 function particleColor(value, thresholds) {
-  const palette = ['#16A34A', '#65A30D', '#CA8A04', '#EA580C', '#DC2626', '#7E22CE'];
+  const palette = colorStandard.groups.particulate.levels.map(level=>level.graph);
   const index = thresholds.findIndex(limit => value <= limit);
   return palette[index < 0 ? 5 : index];
 }
 const pmv = [-0.2,-0.3,-0.5,-0.3,0,0.3,0.6,0.5,0.2,0,-0.1,0,0.2,0.1];
 const histories = [
-  { values: [23.8,23.5,23.2,23.8,24.5,25.4,26.1,25.6,24.8,24.1,23.9,24.4,25.0,24.6], min: 20, max: 28, color: (value, hour) => interpolate(pmv, hour) > 0.5 ? '#CA8A04' : '#16A34A' },
-  { values: [53,55,58,61,57,52,48,46,50,55,59,57,54,56], min: 40, max: 70, color: value => value > 60 ? '#1D4ED8' : '#16A34A' },
+  { values: [23.8,23.5,23.2,23.8,24.5,25.4,26.1,25.6,24.8,24.1,23.9,24.4,25.0,24.6], min: 20, max: 28, color: (value, hour) => interpolate(pmv, hour) > 0.5 ? gradeColor('pmv','slightlyWarm') : gradeColor('pmv','neutral') },
+  { values: [53,55,58,61,57,52,48,46,50,55,59,57,54,56], min: 40, max: 70, color: value => value < 40 ? gradeColor('humidity','dry') : value > 60 ? gradeColor('humidity','wet') : gradeColor('humidity','comfortable') },
   { values: [4,5,8,13,19,26,35,31,24,14,5,4,12,26], min: 0, max: 60, color: value => particleColor(value, [5,15,50,90,140]) },
   { values: [12,11,12,14,17,20,23,24,25,24,23,24,22,17], min: 0, max: 60, color: value => particleColor(value, [15,45,120,195,270]) },
-  { values: [720,850,1120,1280,1040,790,650,730,980,1160,1350,1720,2050,2168], min: 0, max: 2500, color: value => value < 1000 ? '#16A34A' : value <= 2000 ? '#65A30D' : '#EA580C' }
+  { values: [720,850,1120,1280,1040,790,650,730,980,1160,1350,1720,2050,2168], min: 0, max: 2500, color: value => value < 1000 ? gradeColor('co2','good') : value <= 2000 ? gradeColor('co2','moderate') : gradeColor('co2','poor') }
 ];
 let definitions = '<clipPath id="screen"><rect width="502" height="410" rx="82"/></clipPath>';
 definitions += '<linearGradient id="separator" gradientUnits="userSpaceOnUse" x1="23" y1="0" x2="479" y2="0"><stop offset="0" stop-color="#252A2E" stop-opacity="0"/><stop offset="0.09" stop-color="#252A2E"/><stop offset="0.91" stop-color="#252A2E"/><stop offset="1" stop-color="#252A2E" stop-opacity="0"/></linearGradient>';
-for (const color of ['#16A34A', '#65A30D', '#CA8A04', '#1D4ED8', '#EA580C']) {
+for (const color of [...new Set(Object.values(colorStandard.groups).flatMap(group=>group.levels.map(level=>level.graph)))]) {
   definitions += `<linearGradient id="bar${color.slice(1)}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity="0.84"/></linearGradient>`;
 }
 let body = '<rect width="502" height="410" fill="#000000"/>';
@@ -118,8 +117,8 @@ displayOrder.forEach((sourceIndex, index) => {
   const average = samples.reduce((sum, value) => sum + value, 0) / samples.length;
   const averageY = baseline - (average - chart.min) / (chart.max - chart.min) * 49;
   const averagePMV = Array.from({ length: 24 }, (_, hour) => interpolate(pmv, hour)).reduce((sum, value) => sum + value, 0) / 24;
-  const averageColor = sourceIndex === 0 ? (averagePMV > 0.5 ? '#CA8A04' : '#16A34A') : chart.color(average);
-  body += `<path d="M${plotX} ${averageY} H462" stroke="${tint(averageColor, 0.16)}" stroke-width="0.7" stroke-opacity="0.72" stroke-dasharray="4 4" stroke-linecap="butt"/>`;
+  const averageColor = sourceIndex === 0 ? (averagePMV > 0.5 ? gradeColor('pmv','slightlyWarm') : gradeColor('pmv','neutral')) : chart.color(average);
+  body += `<path d="M${plotX} ${averageY} H462" stroke="${averageColor}" stroke-width="0.7" stroke-opacity="0.72" stroke-dasharray="4 4" stroke-linecap="butt"/>`;
   const metric = ['temperature','humidity','pm25','pm10','co2'][sourceIndex];
   const reading = layoutReading(row.value,row.unit,center+22,measure,metric);
   body += text(reading.text, reading.x, reading.baseline, reading.size, '#F5F7F8',600,'start',`letter-spacing="${reading.tracking}"`);
@@ -134,7 +133,7 @@ for (const scale of [1, 4]) {
 }
 console.log(out);
 
-for (const kind of ['temperature', 'humidity', 'co2', 'pm25', 'pm10']) {
+if(process.env.DANY2_SCREENSAVER_SKIP_ASSETS !== '1') for (const kind of ['temperature', 'humidity', 'co2', 'pm25', 'pm10']) {
   for (const scale of [1, 4]) {
     const dir = assetRoot + '/切图/' + scale + 'x';
     fs.mkdirSync(dir, {recursive:true});

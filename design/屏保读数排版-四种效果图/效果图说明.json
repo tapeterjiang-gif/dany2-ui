@@ -1,7 +1,7 @@
 [
   {
     "file": "01-均不向左扩展",
-    "title": "均不左扩",
+    "title": "常规读数",
     "values": {
       "temperature": "24.6",
       "humidity": "56",
@@ -15,11 +15,14 @@
       "co2": false,
       "pm25": false,
       "pm10": false
-    }
+    },
+    "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+    "alignment": "all readings start at x112; filenames retain legacy resource IDs",
+    "colorVersion": "2026-11-29-reference-update2"
   },
   {
     "file": "02-仅CO2向左扩展",
-    "title": "仅 CO₂ 左扩",
+    "title": "CO2四位读数",
     "values": {
       "temperature": "24.6",
       "humidity": "56",
@@ -30,14 +33,17 @@
     "extends": {
       "temperature": false,
       "humidity": false,
-      "co2": true,
+      "co2": false,
       "pm25": false,
       "pm10": false
-    }
+    },
+    "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+    "alignment": "all readings start at x112; filenames retain legacy resource IDs",
+    "colorVersion": "2026-11-29-reference-update2"
   },
   {
     "file": "03-仅PM向左扩展",
-    "title": "仅 PM2.5 / PM10 左扩",
+    "title": "PM三位读数",
     "values": {
       "temperature": "24.6",
       "humidity": "56",
@@ -49,13 +55,16 @@
       "temperature": false,
       "humidity": false,
       "co2": false,
-      "pm25": true,
-      "pm10": true
-    }
+      "pm25": false,
+      "pm10": false
+    },
+    "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+    "alignment": "all readings start at x112; filenames retain legacy resource IDs",
+    "colorVersion": "2026-11-29-reference-update2"
   },
   {
     "file": "04-CO2和PM均向左扩展",
-    "title": "CO₂ 与 PM 均左扩",
+    "title": "CO2四位与PM三位",
     "values": {
       "temperature": "24.6",
       "humidity": "56",
@@ -66,9 +75,12 @@
     "extends": {
       "temperature": false,
       "humidity": false,
-      "co2": true,
-      "pm25": true,
-      "pm10": true
-    }
+      "co2": false,
+      "pm25": false,
+      "pm10": false
+    },
+    "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+    "alignment": "all readings start at x112; filenames retain legacy resource IDs",
+    "colorVersion": "2026-11-29-reference-update2"
   }
 ]

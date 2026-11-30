@@ -1,0 +1,431 @@
+{
+  "date": "2026-11-29",
+  "recoveryFolder": "/Users/peterjiang/.Trash/Dany2-cleanup-20261129-211203",
+  "removed": [
+    {
+      "path": "PM页面-PNG定稿",
+      "bytes": 177244,
+      "reason": "已被现行独立PM、定稿图标或配置流程替代"
+    },
+    {
+      "path": "github-dany2-ui/design/PM页面-PNG定稿",
+      "bytes": 177411,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "PM双参数-动态文字规则",
+      "bytes": 3374,
+      "reason": "已被现行独立PM、定稿图标或配置流程替代"
+    },
+    {
+      "path": "github-dany2-ui/design/PM双参数-动态文字规则",
+      "bytes": 3374,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "湿度图标-候选",
+      "bytes": 908968,
+      "reason": "已被现行独立PM、定稿图标或配置流程替代"
+    },
+    {
+      "path": "屏保图标方案-PNG",
+      "bytes": 268823,
+      "reason": "已被现行独立PM、定稿图标或配置流程替代"
+    },
+    {
+      "path": "github-dany2-ui/design/屏保图标方案-PNG",
+      "bytes": 268823,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "青萍配置页面-PNG设计",
+      "bytes": 188514,
+      "reason": "已被现行独立PM、定稿图标或配置流程替代"
+    },
+    {
+      "path": "github-dany2-ui/design/青萍配置页面-PNG设计",
+      "bytes": 188514,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "配置与系统-静态资源",
+      "bytes": 221500,
+      "reason": "已被现行独立PM、定稿图标或配置流程替代"
+    },
+    {
+      "path": "github-dany2-ui/design/配置与系统-静态资源",
+      "bytes": 221500,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "字体与文字-开发规格/pm-text-layout.js",
+      "bytes": 1553,
+      "reason": "停用的双参数规则、旧评级或旧布局预览"
+    },
+    {
+      "path": "github-dany2-ui/design/字体与文字-开发规格/pm-text-layout.js",
+      "bytes": 1553,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "评级指示器-PNG切图包/PM2.5-PM10",
+      "bytes": 29189,
+      "reason": "停用的双参数规则、旧评级或旧布局预览"
+    },
+    {
+      "path": "github-dany2-ui/design/评级指示器-PNG切图包/PM2.5-PM10",
+      "bytes": 29189,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "评级指示器-PNG切图包/四类评级指示器-全等级预览.png",
+      "bytes": 36763,
+      "reason": "停用的双参数规则、旧评级或旧布局预览"
+    },
+    {
+      "path": "github-dany2-ui/design/评级指示器-PNG切图包/四类评级指示器-全等级预览.png",
+      "bytes": 36763,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "PM独立页面-PNG定稿/五个监测页-标题右置.png",
+      "bytes": 129689,
+      "reason": "停用的双参数规则、旧评级或旧布局预览"
+    },
+    {
+      "path": "github-dany2-ui/design/PM独立页面-PNG定稿/五个监测页-标题右置.png",
+      "bytes": 129689,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/Dany2-十六张产品效果图-PNG.zip",
+      "bytes": 4557086,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/Dany2-十六张产品效果图-PNG.zip",
+      "bytes": 4557086,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/Dany2-PM-UI-assets.zip",
+      "bytes": 135308,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/Dany2-PM-UI-assets.zip",
+      "bytes": 135308,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/Dany2-PM2.5-PM10-评级指示器-PNG切图.zip",
+      "bytes": 25105,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/Dany2-PM2.5-PM10-评级指示器-PNG切图.zip",
+      "bytes": 25105,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/product-pm-angle.png",
+      "bytes": 215935,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/product-pm-angle.png",
+      "bytes": 215935,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/screen-4x.png",
+      "bytes": 145746,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/screen-4x.png",
+      "bytes": 145746,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/Dany2-PM-动态文字排版规则.zip",
+      "bytes": 2246,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/Dany2-PM-动态文字排版规则.zip",
+      "bytes": 2246,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/screen.png",
+      "bytes": 24930,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/screen.png",
+      "bytes": 24930,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/product-pm-front.png",
+      "bytes": 233573,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/product-pm-front.png",
+      "bytes": 233573,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/product-pm-angle-full.png",
+      "bytes": 458750,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/product-pm-angle-full.png",
+      "bytes": 458750,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/product-pm-front-full.png",
+      "bytes": 501343,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/product-pm-front-full.png",
+      "bytes": 501343,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/Dany2-四类评级指示器-PNG切图包.zip",
+      "bytes": 108944,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/assets/Dany2-四类评级指示器-PNG切图包.zip",
+      "bytes": 108944,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/motion-assets/pm-heading.png",
+      "bytes": 69992,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/motion-assets/pm-heading.png",
+      "bytes": 69992,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/motion-assets/pm-rating-base.png",
+      "bytes": 14542,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/motion-assets/pm-rating-base.png",
+      "bytes": 14542,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/motion-assets/pm-rating-glass.png",
+      "bytes": 13575,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/motion-assets/pm-rating-glass.png",
+      "bytes": 13575,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/motion-assets/pm-graph.png",
+      "bytes": 39606,
+      "reason": "未被任何当前页面或动态资源族引用的过时导出"
+    },
+    {
+      "path": "github-dany2-ui/motion-assets/pm-graph.png",
+      "bytes": 39606,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/pm-text-layout.js",
+      "bytes": 1553,
+      "reason": "无调用的旧模块或已停用组件"
+    },
+    {
+      "path": "github-dany2-ui/pm-text-layout.js",
+      "bytes": 1553,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/pm-type-demo.js",
+      "bytes": 2481,
+      "reason": "无调用的旧模块或已停用组件"
+    },
+    {
+      "path": "github-dany2-ui/pm-type-demo.js",
+      "bytes": 2481,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/components/setup",
+      "bytes": 221500,
+      "reason": "无调用的旧模块或已停用组件"
+    },
+    {
+      "path": "github-dany2-ui/assets/components/setup",
+      "bytes": 221500,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/components/ratings/PM2.5-PM10",
+      "bytes": 29189,
+      "reason": "无调用的旧模块或已停用组件"
+    },
+    {
+      "path": "github-dany2-ui/assets/components/ratings/PM2.5-PM10",
+      "bytes": 29189,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/components/ratings/四类评级指示器-全等级预览.png",
+      "bytes": 36763,
+      "reason": "无调用的旧模块或已停用组件"
+    },
+    {
+      "path": "github-dany2-ui/assets/components/ratings/四类评级指示器-全等级预览.png",
+      "bytes": 36763,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/connection-unavailable-overview.png",
+      "bytes": 120145,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/connection-unavailable-overview.png",
+      "bytes": 120145,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/06-正在清除-4x.png",
+      "bytes": 74602,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/06-正在清除-4x.png",
+      "bytes": 74602,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/04-添加失败-4x.png",
+      "bytes": 108386,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/04-添加失败-4x.png",
+      "bytes": 108386,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/03-已添加-4x.png",
+      "bytes": 137073,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/03-已添加-4x.png",
+      "bytes": 137073,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/02-添加中-4x.png",
+      "bytes": 87673,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/02-添加中-4x.png",
+      "bytes": 87673,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/01-等待添加-4x.png",
+      "bytes": 98021,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/01-等待添加-4x.png",
+      "bytes": 98021,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": "dany2-design-guide/dist/assets/configuration/05-长按清除倒计时-4x.png",
+      "bytes": 102506,
+      "reason": "无页面引用的旧配置重复截图"
+    },
+    {
+      "path": "github-dany2-ui/assets/configuration/05-长按清除倒计时-4x.png",
+      "bytes": 102506,
+      "reason": "对应过时源文件的Git工作副本"
+    },
+    {
+      "path": ".DS_Store",
+      "bytes": 8196,
+      "reason": "系统缓存文件"
+    },
+    {
+      "path": "dany2-design-guide/.DS_Store",
+      "bytes": 8196,
+      "reason": "系统缓存文件"
+    }
+  ],
+  "removedEntries": 75,
+  "removedBytes": 18171971,
+  "cssCleanup": [
+    {
+      "page": "index.html",
+      "removedSelectors": 26,
+      "bytesSaved": 1510
+    },
+    {
+      "page": "configuration.html",
+      "removedSelectors": 49,
+      "bytesSaved": 3717
+    },
+    {
+      "page": "screensaver.html",
+      "removedSelectors": 48,
+      "bytesSaved": 3700
+    },
+    {
+      "page": "power.html",
+      "removedSelectors": 48,
+      "bytesSaved": 3667
+    }
+  ],
+  "updated": [
+    "七页分页及状态栏说明",
+    "青萍正式iOS图标预览",
+    "青萍等待页字体与坐标",
+    "移除已停用的开关机文字样式",
+    "统一当前读数、评级和组件说明",
+    "现行README与目录说明",
+    "按现行源文件重建全部分类包和总资源包",
+    "重建配置流程组图及Matter重新配对参考",
+    "同步青萍正式图标的四张产品效果图",
+    "压缩网页样式并更新离线包"
+  ],
+  "currentPackages": 29,
+  "verification": {
+    "localLinksAndAnchors": 425,
+    "downloadPackages": 29,
+    "retiredResourcesAbsent": true,
+    "pmRangeCases": 1000,
+    "sevenPageLoop": true,
+    "gitHistoryPreserved": true,
+    "publicationPerformed": false,
+    "allInlineAndLoadedScriptsParse": true,
+    "websiteAndGitMirrorMatch": true,
+    "offlineContentMatches": true
+  },
+  "archivePolicy": "完整开发包保留现行原生/4x参考、组件、字体与许可；产品照片及屏保四状态导出保留独立下载，不重复纳入开发总包。"
+}

@@ -1,0 +1,299 @@
+{
+  "canvas": [
+    502,
+    410
+  ],
+  "pages": [
+    {
+      "key": "temperature",
+      "title": "Temperature",
+      "value": "24.6",
+      "unit": "°C",
+      "file": "温度页面-PNG定稿/温度页面-定稿",
+      "reading": {
+        "x": 26,
+        "baseline": 218.359375,
+        "size": 168,
+        "tracking": -9.333333333333334,
+        "visibleBottom": 220,
+        "integerDigits": 2
+      },
+      "unitLayout": {
+        "x": 348,
+        "baseline": 210,
+        "size": 48
+      },
+      "titleLayout": {
+        "x": 348,
+        "size": 36,
+        "visibleCenterY": 134,
+        "kind": "icon",
+        "opticalOffsetY": -6
+      },
+      "titleIcon": {
+        "x": 348,
+        "y": 116,
+        "width": 36,
+        "height": 36,
+        "visibleCenterY": 134,
+        "opticalOffsetY": -6
+      },
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "trackX": 466,
+        "trackY": 110,
+        "trackWidth": 8,
+        "trackHeight": 110,
+        "motionOrigin": [
+          470,
+          165
+        ],
+        "visibleBottom": 220,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "style": "flat solid highlight",
+        "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+        "selectedColor": "#4ADE80"
+      }
+    },
+    {
+      "key": "humidity",
+      "title": "Relative Humidity",
+      "value": "56",
+      "unit": "%RH",
+      "file": "相对湿度页面-PNG定稿/相对湿度页面-定稿",
+      "reading": {
+        "x": 26,
+        "baseline": 218.359375,
+        "size": 168,
+        "tracking": -9.333333333333334,
+        "visibleBottom": 220,
+        "integerDigits": 2
+      },
+      "unitLayout": {
+        "x": 223,
+        "baseline": 210,
+        "size": 48
+      },
+      "titleLayout": {
+        "x": 223,
+        "size": 36,
+        "visibleCenterY": 134,
+        "kind": "icon",
+        "opticalOffsetY": -6
+      },
+      "titleIcon": {
+        "x": 223,
+        "y": 116,
+        "width": 36,
+        "height": 36,
+        "visibleCenterY": 134,
+        "opticalOffsetY": -6
+      },
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "trackX": 466,
+        "trackY": 110,
+        "trackWidth": 8,
+        "trackHeight": 110,
+        "motionOrigin": [
+          470,
+          165
+        ],
+        "visibleBottom": 220,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "style": "flat solid highlight",
+        "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+        "selectedColor": "#4ADE80"
+      }
+    },
+    {
+      "key": "co2",
+      "title": "CO2",
+      "value": "865",
+      "unit": "ppm",
+      "file": "CO2页面-PNG定稿/CO2页面-定稿",
+      "reading": {
+        "x": 26,
+        "baseline": 218.4375,
+        "size": 160,
+        "tracking": -8.88888888888889,
+        "visibleBottom": 220,
+        "integerDigits": 3
+      },
+      "unitLayout": {
+        "x": 297,
+        "baseline": 210,
+        "size": 42
+      },
+      "titleLayout": {
+        "x": 297,
+        "baseline": 150.67138671875,
+        "size": 30,
+        "visibleCenterY": 140,
+        "kind": "text"
+      },
+      "titleIcon": null,
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "trackX": 466,
+        "trackY": 110,
+        "trackWidth": 8,
+        "trackHeight": 110,
+        "motionOrigin": [
+          470,
+          165
+        ],
+        "visibleBottom": 220,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "style": "flat solid highlight",
+        "exampleState": "good",
+        "exampleStateId": 3,
+        "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+        "selectedColor": "#4ADE80"
+      }
+    },
+    {
+      "key": "pm25",
+      "title": "PM2.5",
+      "value": "999",
+      "unit": "μg/m³",
+      "file": "PM独立页面-PNG定稿/PM2.5页面-定稿",
+      "reading": {
+        "x": 26,
+        "baseline": 219.140625,
+        "size": 160,
+        "tracking": -8.88888888888889,
+        "visibleBottom": 220,
+        "integerDigits": 3
+      },
+      "unitLayout": {
+        "x": 297,
+        "baseline": 210,
+        "size": 42
+      },
+      "titleLayout": {
+        "x": 297,
+        "baseline": 150.67138671875,
+        "size": 30,
+        "visibleCenterY": 140,
+        "kind": "text"
+      },
+      "titleIcon": null,
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "trackX": 466,
+        "trackY": 110,
+        "trackWidth": 8,
+        "trackHeight": 110,
+        "motionOrigin": [
+          470,
+          165
+        ],
+        "visibleBottom": 220,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "style": "flat solid highlight",
+        "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+        "selectedColor": "#C084FC"
+      }
+    },
+    {
+      "key": "pm10",
+      "title": "PM10",
+      "value": "999",
+      "unit": "μg/m³",
+      "file": "PM独立页面-PNG定稿/PM10页面-定稿",
+      "reading": {
+        "x": 26,
+        "baseline": 219.140625,
+        "size": 160,
+        "tracking": -8.88888888888889,
+        "visibleBottom": 220,
+        "integerDigits": 3
+      },
+      "unitLayout": {
+        "x": 297,
+        "baseline": 210,
+        "size": 42
+      },
+      "titleLayout": {
+        "x": 297,
+        "baseline": 150.6640625,
+        "size": 30,
+        "visibleCenterY": 140,
+        "kind": "text"
+      },
+      "titleIcon": null,
+      "rating": {
+        "x": 462,
+        "y": 108,
+        "width": 16,
+        "height": 114,
+        "trackX": 466,
+        "trackY": 110,
+        "trackWidth": 8,
+        "trackHeight": 110,
+        "motionOrigin": [
+          470,
+          165
+        ],
+        "visibleBottom": 220,
+        "inactiveOpacity": 0.78,
+        "activeX": 464,
+        "activeWidth": 12,
+        "style": "flat solid highlight",
+        "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+        "selectedColor": "#C084FC"
+      }
+    }
+  ],
+  "readingRules": {
+    "integerDigits": "Exclude sign, decimal point and fractional part.",
+    "sizes": {
+      "3": 160,
+      "1-2": 168,
+      "4+": 140
+    },
+    "fit": "Measure number and unit; reduce size by integer pixels only if endX exceeds458.",
+    "visibleBottom": 220,
+    "baselineFormula": "220 + minGlyphY * fontSize / fontUnitsPerEm",
+    "unitBaseline": 210
+  },
+  "titleRow": {
+    "visibleCenterY": 140,
+    "iconCanvasTop": 116,
+    "iconSize": 36,
+    "textSize": 30,
+    "textBaselineFormula": "140 + (maxGlyphY + minGlyphY) * fontSize / (2 * fontUnitsPerEm)",
+    "alignment": "Text center140; icons raised6px for optical balance.",
+    "textVisibleCenterY": 140,
+    "iconVisibleCenterY": 134,
+    "iconOpticalOffsetY": -6
+  },
+  "colorStandard": {
+    "source": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+    "roleSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+    "inactiveRating": "state, opacity.78",
+    "activeRatingAndCharts": "graph, exact hex; no custom tint",
+    "version": "2026-11-29-reference-update2"
+  }
+}

@@ -12,7 +12,14 @@
     "height": 3,
     "radius": 3,
     "x": "35 + i*18",
-    "y": "394 - h"
+    "y": "394 - h",
+    "appliesTo": [
+      "temperature",
+      "humidity",
+      "co2",
+      "pm25",
+      "pm10"
+    ]
   },
   "double": {
     "file": "double-bar-top-cap.png",
@@ -22,7 +29,8 @@
     "PM25_x": "35 + i*18",
     "PM10_x": "35 + i*18 + 7",
     "gap": 1,
-    "y": "394 - h_for_this_series"
+    "y": "394 - h_for_this_series",
+    "scope": "Retained primitive only; not used by the five monitoring pages. Screensaver has its own layout."
   },
   "format": "white alpha shape; tint per bar grade; 1x and 4x",
   "heightFormula": "clamp((value-minValue)*scale,0,94) * reveal"

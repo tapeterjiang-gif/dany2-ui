@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "source": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+  "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+  "changes": [
+    "CO2及颗粒物中等档state:#A59408、graph:#DAD621、background:#F7FBC6、label:#5B4713",
+    "PMV稍暖档继续使用#CA8A04/#FACC15",
+    "分档、字号、几何与交互不变"
+  ],
+  "legacyDuplicatesRemoved": [
+    {
+      "path": "屏保读数排版-四种效果图/四种屏保效果图-PNG.zip",
+      "recovery": "/Users/peterjiang/.Trash/Dany2-rating-colors-20261129/屏保读数排版-四种效果图/四种屏保效果图-PNG.zip"
+    },
+    {
+      "path": "github-dany2-ui/design/屏保读数排版-四种效果图/四种屏保效果图-PNG.zip",
+      "recovery": "/Users/peterjiang/.Trash/Dany2-rating-colors-20261129/github-dany2-ui/design/屏保读数排版-四种效果图/四种屏保效果图-PNG.zip"
+    }
+  ],
+  "previousChanges": [
+    "CO2中等档改用黄色CA8A04/FACC15",
+    "柱形及均线使用图示色",
+    "评级底条保持状态色与78%不透明度，选中段使用图示色",
+    "屏保图标与图表使用图示色",
+    "保留默认EEA/UBA/PMV分档及已确认的几何和字号"
+  ],
+  "version": "2026-11-29-reference-update2",
+  "sourceSha256": "7b0f8a35443296b73fc05bfb75e917f8e71a56cc8082e737d48ef18d39aac203",
+  "latestDiff": [
+    {
+      "group": "co2",
+      "grade": "moderate",
+      "role": "state",
+      "old": "#CA8A04",
+      "new": "#A59408"
+    },
+    {
+      "group": "co2",
+      "grade": "moderate",
+      "role": "background",
+      "old": "#FEF9C3",
+      "new": "#F7FBC6"
+    },
+    {
+      "group": "co2",
+      "grade": "moderate",
+      "role": "graph",
+      "old": "#FACC15",
+      "new": "#DAD621"
+    },
+    {
+      "group": "co2",
+      "grade": "moderate",
+      "role": "label",
+      "old": "#713F12",
+      "new": "#5B4713"
+    },
+    {
+      "group": "particulate",
+      "grade": "moderate",
+      "role": "state",
+      "old": "#CA8A04",
+      "new": "#A59408"
+    },
+    {
+      "group": "particulate",
+      "grade": "moderate",
+      "role": "background",
+      "old": "#FEF9C3",
+      "new": "#F7FBC6"
+    },
+    {
+      "group": "particulate",
+      "grade": "moderate",
+      "role": "graph",
+      "old": "#FACC15",
+      "new": "#DAD621"
+    },
+    {
+      "group": "particulate",
+      "grade": "moderate",
+      "role": "label",
+      "old": "#713F12",
+      "new": "#5B4713"
+    }
+  ]
+}
