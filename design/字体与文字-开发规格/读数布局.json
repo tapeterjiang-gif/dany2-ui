@@ -108,11 +108,25 @@
     "paginationY": 22,
     "paginationPitch": 18,
     "batteryCharging": {
-      "x": 399.8,
-      "y": 14,
-      "width": 12,
-      "height": 16,
-      "showWhen": "charging"
+      "method": "program-drawn fill, no lightning icon",
+      "x": 390.6,
+      "y": 15.6,
+      "width": 30.4,
+      "height": 12.8,
+      "radius": 1.28,
+      "color": "#22C55E",
+      "cycleMs": 2400,
+      "growMs": 1800,
+      "holdMs": 400,
+      "emptyPauseMs": 200,
+      "full": "solid full green; stop cycling",
+      "unplugged": "show actual level; stop cycling",
+      "drawOrder": "clear fill region → green fill → empty battery frame",
+      "implementation": "动效/battery-motion.js",
+      "target": "current actual battery level / 100",
+      "fillWidthFormula": "30.4 * clamp(level,0,100)/100 * cycleProgress",
+      "snapshotLevel": 75,
+      "hold": "hold at actual level for400ms"
     }
   },
   "co2Title": {
