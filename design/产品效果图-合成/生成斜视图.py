@@ -1,0 +1,10 @@
+# coding: utf-8
+"""Requires Pillow, numpy, opencv-python. Run from the project root."""
+from pathlib import Path
+from PIL import Image
+import numpy as np,cv2,json
+root=Path.cwd();folder=Path(__file__).resolve().parent;assets=root/'dany2-design-guide/dist/assets';spec=json.loads((folder/'透视与裁切坐标.json').read_text());matrix=np.array(spec['ui']);base=np.array(Image.open(folder/'斜视-无UI底图.png').convert('RGB'));h,w=base.shape[:2]
+keys=['temperature','humidity','co2','pm25','pm10','qingping','matter','power-on','power-off']
+for key in keys:
+ source=assets/(key+'-4x.png' if key.startswith('power-') else key+'-screen-4x.png');ui=Image.open(source).convert('RGBA');assert list(ui.size)==spec['sourceCanvas'];rgb=np.array(ui.convert('RGB'));alpha=np.array(ui.getchannel('A'));warp=cv2.warpPerspective(rgb,matrix,(w,h),flags=cv2.INTER_LANCZOS4);mask=cv2.warpPerspective(alpha,matrix,(w,h),flags=cv2.INTER_LINEAR).astype(float)/255;image=Image.fromarray(np.clip(base*(1-mask[:,:,None])+warp*mask[:,:,None],0,255).round().astype('uint8'));image.save(assets/f'product-{key}-angle-full.png');image.crop(tuple(spec['crop'])).resize(tuple(spec['previewSize']),Image.Resampling.LANCZOS).save(assets/f'product-{key}-angle.png')
+print('Generated9 clean perspective views and9 corresponding previews.')

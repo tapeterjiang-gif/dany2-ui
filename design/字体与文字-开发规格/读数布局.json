@@ -12,8 +12,8 @@
       "temperature": 348,
       "humidity": 223,
       "co2": 297,
-      "pm25": 297,
-      "pm10": 297
+      "pm25": 223,
+      "pm10": 223
     },
     "textOnlyMetrics": [
       "co2",
@@ -49,12 +49,12 @@
       "size": 42
     },
     "pm25": {
-      "x": 297,
+      "x": 223,
       "baseline": 210,
       "size": 42
     },
     "pm10": {
-      "x": 297,
+      "x": 223,
       "baseline": 210,
       "size": 42
     }
@@ -159,5 +159,19 @@
     "state": "good",
     "visibleBottom": 220
   },
-  "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html"
+  "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
+  "pmReferenceExamples": {
+    "pm25": {
+      "value": 12,
+      "fontSize": 168,
+      "unitX": 223,
+      "state": "fair"
+    },
+    "pm10": {
+      "value": 28,
+      "fontSize": 168,
+      "unitX": 223,
+      "state": "fair"
+    }
+  }
 }

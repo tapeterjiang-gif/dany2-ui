@@ -233,24 +233,24 @@
     {
       "key": "pm25",
       "title": "PM2.5",
-      "value": "999",
+      "value": "12",
       "unit": "μg/m³",
       "file": "PM独立页面-PNG定稿/PM2.5页面-定稿",
       "reading": {
         "x": 26,
-        "baseline": 219.140625,
-        "size": 160,
-        "tracking": -8.88888888888889,
+        "baseline": 220,
+        "size": 168,
+        "tracking": -9.333333333333334,
         "visibleBottom": 220,
-        "integerDigits": 3
+        "integerDigits": 2
       },
       "unitLayout": {
-        "x": 297,
+        "x": 223,
         "baseline": 210,
         "size": 42
       },
       "titleLayout": {
-        "x": 297,
+        "x": 223,
         "baseline": 150.67138671875,
         "size": 30,
         "visibleCenterY": 140,
@@ -276,7 +276,9 @@
         "activeWidth": 12,
         "style": "flat solid highlight",
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
-        "selectedColor": "#C084FC"
+        "selectedColor": "#A3E635",
+        "exampleState": "fair",
+        "exampleStateId": 5
       },
       "chart": {
         "baselineY": 394,
@@ -303,24 +305,24 @@
     {
       "key": "pm10",
       "title": "PM10",
-      "value": "999",
+      "value": "28",
       "unit": "μg/m³",
       "file": "PM独立页面-PNG定稿/PM10页面-定稿",
       "reading": {
         "x": 26,
-        "baseline": 219.140625,
-        "size": 160,
-        "tracking": -8.88888888888889,
+        "baseline": 218.359375,
+        "size": 168,
+        "tracking": -9.333333333333334,
         "visibleBottom": 220,
-        "integerDigits": 3
+        "integerDigits": 2
       },
       "unitLayout": {
-        "x": 297,
+        "x": 223,
         "baseline": 210,
         "size": 42
       },
       "titleLayout": {
-        "x": 297,
+        "x": 223,
         "baseline": 150.6640625,
         "size": 30,
         "visibleCenterY": 140,
@@ -346,7 +348,9 @@
         "activeWidth": 12,
         "style": "flat solid highlight",
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
-        "selectedColor": "#C084FC"
+        "selectedColor": "#A3E635",
+        "exampleState": "fair",
+        "exampleStateId": 5
       },
       "chart": {
         "baselineY": 394,

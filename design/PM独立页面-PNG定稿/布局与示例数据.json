@@ -7,29 +7,30 @@
     {
       "key": "pm25",
       "name": "PM2.5",
-      "value": 999,
+      "value": 12,
       "average": 10,
-      "unitX": 297,
+      "unitX": 223,
       "range": [
         0,
         999
       ],
       "title": {
-        "x": 297,
+        "x": 223,
         "baseline": 150.67138671875,
         "size": 30,
-        "visibleCenterY": 140
+        "visibleCenterY": 140,
+        "kind": "text"
       },
       "reading": {
         "x": 26,
-        "baseline": 219.140625,
-        "size": 160,
-        "tracking": -8.88888888888889,
+        "baseline": 220,
+        "size": 168,
+        "tracking": -9.333333333333334,
         "visibleBottom": 220,
-        "integerDigits": 3
+        "integerDigits": 2
       },
       "unit": {
-        "x": 297,
+        "x": 223,
         "baseline": 210,
         "size": 42
       },
@@ -97,14 +98,16 @@
         "y": 108,
         "width": 16,
         "height": 114,
-        "grade": 5,
+        "grade": 1,
         "visibleBottom": 220,
         "trackX": 466,
         "trackWidth": 8,
         "inactiveOpacity": 0.78,
         "activeX": 464,
         "activeWidth": 12,
-        "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources"
+        "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+        "exampleState": "fair",
+        "exampleStateId": 5
       },
       "stateColors": [
         "#16A34A",
@@ -127,29 +130,30 @@
     {
       "key": "pm10",
       "name": "PM10",
-      "value": 999,
+      "value": 28,
       "average": 24,
-      "unitX": 297,
+      "unitX": 223,
       "range": [
         0,
         999
       ],
       "title": {
-        "x": 297,
+        "x": 223,
         "baseline": 150.6640625,
         "size": 30,
-        "visibleCenterY": 140
+        "visibleCenterY": 140,
+        "kind": "text"
       },
       "reading": {
         "x": 26,
-        "baseline": 219.140625,
-        "size": 160,
-        "tracking": -8.88888888888889,
+        "baseline": 218.359375,
+        "size": 168,
+        "tracking": -9.333333333333334,
         "visibleBottom": 220,
-        "integerDigits": 3
+        "integerDigits": 2
       },
       "unit": {
-        "x": 297,
+        "x": 223,
         "baseline": 210,
         "size": 42
       },
@@ -217,14 +221,16 @@
         "y": 108,
         "width": 16,
         "height": 114,
-        "grade": 5,
+        "grade": 1,
         "visibleBottom": 220,
         "trackX": 466,
         "trackWidth": 8,
         "inactiveOpacity": 0.78,
         "activeX": 464,
         "activeWidth": 12,
-        "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources"
+        "colorSource": "https://tapeterjiang-gif.github.io/environment_rating/design.html#color-resources",
+        "exampleState": "fair",
+        "exampleStateId": 5
       },
       "stateColors": [
         "#16A34A",
