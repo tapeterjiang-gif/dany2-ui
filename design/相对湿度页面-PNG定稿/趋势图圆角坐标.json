@@ -5,13 +5,13 @@
   },
   "baselineY": 394,
   "groupCount": 24,
-  "groupStep": 18,
+  "groupStep": 16.869565217391305,
   "single": {
     "file": "single-bar-top-cap.png",
     "width": 13,
     "height": 3,
     "radius": 3,
-    "x": "35 + i*18",
+    "x": "48 + i*(18 - 26/23)",
     "y": "394 - h"
   },
   "double": {
@@ -25,5 +25,20 @@
     "y": "394 - h_for_this_series"
   },
   "format": "white alpha shape; tint per bar grade; 1x and 4x",
-  "heightFormula": "clamp((value-minValue)*scale,0,94) * reveal"
+  "heightFormula": "clamp((value-minValue)*scale,0,94) * reveal",
+  "meanLine": {
+    "x1": 18,
+    "x2": 484,
+    "width": 1.25,
+    "dash": [
+      4.5,
+      4
+    ]
+  },
+  "horizontalInset": {
+    "eachSide": 13,
+    "barWidthUnchanged": 13,
+    "gap": 3.8695652173913047,
+    "scope": "bars only"
+  }
 }

@@ -58,6 +58,27 @@
         "style": "flat solid highlight",
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
         "selectedColor": "#4ADE80"
+      },
+      "chart": {
+        "baselineY": 394,
+        "count": 24,
+        "barWidth": 13,
+        "firstBarX": 48,
+        "barStep": 16.869565217391305,
+        "gap": 3.8695652173913047,
+        "topRadius": 3,
+        "meanLine": {
+          "x1": 18,
+          "x2": 484,
+          "width": 1.25,
+          "dash": [
+            4.5,
+            4
+          ]
+        },
+        "insetEachSide": 13,
+        "totalWidthReduction": 26,
+        "insetScope": "bars only; mean line retains full width"
       }
     },
     {
@@ -114,6 +135,27 @@
         "style": "flat solid highlight",
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
         "selectedColor": "#4ADE80"
+      },
+      "chart": {
+        "baselineY": 394,
+        "count": 24,
+        "barWidth": 13,
+        "firstBarX": 48,
+        "barStep": 16.869565217391305,
+        "gap": 3.8695652173913047,
+        "topRadius": 3,
+        "meanLine": {
+          "x1": 18,
+          "x2": 484,
+          "width": 1.25,
+          "dash": [
+            4.5,
+            4
+          ]
+        },
+        "insetEachSide": 13,
+        "totalWidthReduction": 26,
+        "insetScope": "bars only; mean line retains full width"
       }
     },
     {
@@ -165,6 +207,27 @@
         "exampleStateId": 3,
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
         "selectedColor": "#4ADE80"
+      },
+      "chart": {
+        "baselineY": 394,
+        "count": 24,
+        "barWidth": 13,
+        "firstBarX": 48,
+        "barStep": 16.869565217391305,
+        "gap": 3.8695652173913047,
+        "topRadius": 3,
+        "meanLine": {
+          "x1": 18,
+          "x2": 484,
+          "width": 1.25,
+          "dash": [
+            4.5,
+            4
+          ]
+        },
+        "insetEachSide": 13,
+        "totalWidthReduction": 26,
+        "insetScope": "bars only; mean line retains full width"
       }
     },
     {
@@ -214,6 +277,27 @@
         "style": "flat solid highlight",
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
         "selectedColor": "#C084FC"
+      },
+      "chart": {
+        "baselineY": 394,
+        "count": 24,
+        "barWidth": 13,
+        "firstBarX": 48,
+        "barStep": 16.869565217391305,
+        "gap": 3.8695652173913047,
+        "topRadius": 3,
+        "meanLine": {
+          "x1": 18,
+          "x2": 484,
+          "width": 1.25,
+          "dash": [
+            4.5,
+            4
+          ]
+        },
+        "insetEachSide": 13,
+        "totalWidthReduction": 26,
+        "insetScope": "bars only; mean line retains full width"
       }
     },
     {
@@ -263,6 +347,27 @@
         "style": "flat solid highlight",
         "colorStandard": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
         "selectedColor": "#C084FC"
+      },
+      "chart": {
+        "baselineY": 394,
+        "count": 24,
+        "barWidth": 13,
+        "firstBarX": 48,
+        "barStep": 16.869565217391305,
+        "gap": 3.8695652173913047,
+        "topRadius": 3,
+        "meanLine": {
+          "x1": 18,
+          "x2": 484,
+          "width": 1.25,
+          "dash": [
+            4.5,
+            4
+          ]
+        },
+        "insetEachSide": 13,
+        "totalWidthReduction": 26,
+        "insetScope": "bars only; mean line retains full width"
       }
     }
   ],
