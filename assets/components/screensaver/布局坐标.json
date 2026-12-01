@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-21-readings-48px",
+  "version": "2026-12-01 / final CO2 and PM captions",
   "canvas": {
     "width": 502,
     "height": 410,
@@ -133,15 +133,24 @@
         "height": 40,
         "visibleLeftX": 55.25,
         "colorRule": "grade color of current reading",
-        "appearance": "Material Symbols Rounded air, fitted to 33.5×28.5px",
+        "appearance": "small air symbol above large centered CO2 caption",
         "visualWidth": 30,
         "alignment": "visible alpha bottom aligned with reading glyph bottom",
         "visibleBottomY": 250.5,
         "caption": "CO2",
-        "captionSize": 10,
+        "captionSize": 15,
         "captionX": 55.25,
-        "captionBaseline": 228.25,
-        "captionNumberSize": 8
+        "captionBaseline": 250.35,
+        "captionNumberSize": 8,
+        "captionWeight": 600,
+        "captionCenterX": 70.25,
+        "captionIncludedInPng": true,
+        "graphic": {
+          "localX": 6.25,
+          "localY": 5,
+          "width": 20,
+          "height": 14.28
+        }
       },
       "reading": {
         "x": 112,
@@ -183,12 +192,15 @@
         "height": 40,
         "visibleLeftX": 55.25,
         "colorRule": "grade color of current reading",
-        "appearance": "Material Symbols Rounded blur_on, 26×26px, small peripheral dots enlarged, with 2.5 caption",
+        "appearance": "particle dot matrix with full PM2.5 caption",
         "visualWidth": 30,
-        "captionSize": 12,
-        "captionBaseline": 315,
+        "captionSize": 10,
+        "captionBaseline": 318.25,
         "alignment": "visible alpha bottom aligned with reading glyph bottom",
-        "visibleBottomY": 318.5
+        "visibleBottomY": 318.5,
+        "caption": "PM2.5",
+        "captionCenterX": 70.25,
+        "captionIncludedInPng": true
       },
       "reading": {
         "x": 112,
@@ -246,12 +258,15 @@
         "height": 40,
         "visibleLeftX": 55.25,
         "colorRule": "grade color of current reading",
-        "appearance": "Material Symbols Rounded blur_on, 26×26px, small peripheral dots enlarged, with 10 caption",
+        "appearance": "particle dot matrix with full PM10 caption",
         "visualWidth": 30,
-        "captionSize": 12,
-        "captionBaseline": 383,
+        "captionSize": 10,
+        "captionBaseline": 386.25,
         "alignment": "visible alpha bottom aligned with reading glyph bottom",
-        "visibleBottomY": 386.5
+        "visibleBottomY": 386.5,
+        "caption": "PM10",
+        "captionCenterX": 70.25,
+        "captionIncludedInPng": true
       },
       "reading": {
         "x": 112,
