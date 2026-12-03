@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-01 / final CO2 and PM captions",
+  "version": "2026-12-02 /28px header",
   "canvas": {
     "width": 502,
     "height": 410,
@@ -16,13 +16,13 @@
     "time": {
       "x": 64,
       "baseline": 39,
-      "size": 26,
+      "size": 28,
       "weight": 400
     },
     "duration": {
       "rightX": 438,
       "baseline": 39,
-      "size": 26,
+      "size": 28,
       "weight": 400,
       "text": "24 HOURS"
     },

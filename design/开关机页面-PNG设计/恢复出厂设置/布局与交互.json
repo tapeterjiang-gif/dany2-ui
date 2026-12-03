@@ -1,0 +1,88 @@
+{
+  "canvas": {
+    "width": 502,
+    "height": 410,
+    "cornerRadius": 82,
+    "background": "#000000"
+  },
+  "statusBar": false,
+  "trigger": {
+    "source": "existing firmware factory-reset event",
+    "gesture": "press device button four times consecutively",
+    "pressCount": 4,
+    "windowMs": "reuse existing firmware detection window",
+    "screenConfirmation": false
+  },
+  "restoreIcon": {
+    "asset": "切图/1x/restore-arrow.png",
+    "x": 215,
+    "y": 114,
+    "width": 72,
+    "height": 72,
+    "rotationCenter": [
+      251,
+      150
+    ],
+    "color": "#F5F7F8",
+    "appearance": {
+      "style": "circular sweep with open line chevron; no solid arrowhead",
+      "arcRadius": 24,
+      "arcSweepDegrees": 300,
+      "strokeWidth": 3.2,
+      "lineCap": "round",
+      "lineJoin": "round"
+    }
+  },
+  "text": [
+    {
+      "content": "Restoring factory settings",
+      "font": "Roboto SemiBold",
+      "fontSize": 30,
+      "weight": 600,
+      "centerX": 251,
+      "baselineY": 240,
+      "color": "#F5F7F8"
+    },
+    {
+      "content": "正在恢复出厂设置",
+      "font": "Noto Sans CJK SC Regular",
+      "fontSize": 30,
+      "weight": 400,
+      "centerX": 251,
+      "baselineY": 284,
+      "color": "#F5F7F8"
+    }
+  ],
+  "motion": {
+    "periodMs": 2000,
+    "direction": "clockwise",
+    "easing": "linear",
+    "repeats": "until actual reset completion",
+    "drawing": "text layer and separately rotated restore icon",
+    "fakeProgress": false,
+    "countdown": false
+  },
+  "exit": {
+    "onSuccess": "follow the device actual restart flow; design recommends power-on wordmark then initial setup",
+    "onFailure": "handle actual firmware failure without announcing success",
+    "fixedDurationMs": null
+  },
+  "delivery": {
+    "native": "恢复出厂设置-502x410.png",
+    "highResolution": "恢复出厂设置-4x.png",
+    "textLayer": "恢复出厂设置-文字层-4x.png",
+    "scales": [
+      1,
+      4
+    ],
+    "animationPreview": {
+      "file": "恢复出厂设置-动画预览.png",
+      "format": "Animated PNG",
+      "frames": 50,
+      "frameDurationMs": 40,
+      "periodMs": 2000,
+      "loop": "infinite",
+      "use": "visual reference only; firmware rotates single transparent PNG"
+    }
+  }
+}
