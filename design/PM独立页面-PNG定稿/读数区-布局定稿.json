@@ -25,17 +25,17 @@
       },
       "titleLayout": {
         "x": 348,
-        "size": 36,
-        "visibleCenterY": 134,
+        "size": 44,
+        "visibleCenterY": 124,
         "kind": "icon",
         "opticalOffsetY": -6
       },
       "titleIcon": {
         "x": 348,
-        "y": 116,
-        "width": 36,
-        "height": 36,
-        "visibleCenterY": 134,
+        "y": 102,
+        "width": 44,
+        "height": 44,
+        "visibleCenterY": 124,
         "opticalOffsetY": -6
       },
       "rating": {
@@ -102,17 +102,17 @@
       },
       "titleLayout": {
         "x": 223,
-        "size": 36,
-        "visibleCenterY": 134,
+        "size": 44,
+        "visibleCenterY": 124,
         "kind": "icon",
         "opticalOffsetY": -6
       },
       "titleIcon": {
         "x": 223,
-        "y": 116,
-        "width": 36,
-        "height": 36,
-        "visibleCenterY": 134,
+        "y": 102,
+        "width": 44,
+        "height": 44,
+        "visibleCenterY": 124,
         "opticalOffsetY": -6
       },
       "rating": {
@@ -179,9 +179,9 @@
       },
       "titleLayout": {
         "x": 297,
-        "baseline": 150.67138671875,
-        "size": 30,
-        "visibleCenterY": 140,
+        "baseline": 142.8056640625,
+        "size": 36,
+        "visibleCenterY": 130,
         "kind": "text"
       },
       "titleIcon": null,
@@ -251,9 +251,9 @@
       },
       "titleLayout": {
         "x": 223,
-        "baseline": 150.67138671875,
-        "size": 30,
-        "visibleCenterY": 140,
+        "baseline": 142.8056640625,
+        "size": 36,
+        "visibleCenterY": 130,
         "kind": "text"
       },
       "titleIcon": null,
@@ -323,9 +323,9 @@
       },
       "titleLayout": {
         "x": 223,
-        "baseline": 150.6640625,
-        "size": 30,
-        "visibleCenterY": 140,
+        "baseline": 142.796875,
+        "size": 36,
+        "visibleCenterY": 130,
         "kind": "text"
       },
       "titleIcon": null,
@@ -388,14 +388,14 @@
     "unitBaseline": 210
   },
   "titleRow": {
-    "visibleCenterY": 140,
-    "iconCanvasTop": 116,
-    "iconSize": 36,
-    "textSize": 30,
-    "textBaselineFormula": "140 + (maxGlyphY + minGlyphY) * fontSize / (2 * fontUnitsPerEm)",
-    "alignment": "Text center140; icons raised6px for optical balance.",
-    "textVisibleCenterY": 140,
-    "iconVisibleCenterY": 134,
+    "visibleCenterY": 130,
+    "iconCanvasTop": 102,
+    "iconSize": 44,
+    "textSize": 36,
+    "textBaselineFormula": "130 + (maxGlyphY + minGlyphY) * fontSize / (2 * fontUnitsPerEm)",
+    "alignment": "Text center130;44px icons center124 with6px optical correction.",
+    "textVisibleCenterY": 130,
+    "iconVisibleCenterY": 124,
     "iconOpticalOffsetY": -6
   },
   "colorStandard": {

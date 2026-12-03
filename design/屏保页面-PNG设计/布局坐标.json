@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02 /28px header",
+  "version": "2026-12-03 / shared fixed clock",
   "canvas": {
     "width": 502,
     "height": 410,
@@ -15,19 +15,21 @@
   "header": {
     "time": {
       "x": 64,
-      "baseline": 39,
+      "baseline": 35,
       "size": 28,
-      "weight": 400
+      "weight": 400,
+      "color": "#F5F7F8"
     },
     "duration": {
       "rightX": 438,
-      "baseline": 39,
+      "baseline": 35,
       "size": 28,
       "weight": 400,
       "text": "24 HOURS"
     },
     "color": "#F5F7F8",
-    "separatorY": 58
+    "separatorY": 58,
+    "timeTransition": "Shared fixed clock layer with monitoring pages."
   },
   "rows": [
     {

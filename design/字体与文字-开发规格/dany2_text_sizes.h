@@ -3,8 +3,9 @@
 
 #define DANY2_STATUS_TIME_PX 28
 /* PM2.5 and PM10 each use an independent single-value page. */
-#define DANY2_READING_TITLE_PX 30
-#define DANY2_CO2_TITLE_PX 30
+#define DANY2_READING_TITLE_PX 36
+#define DANY2_CO2_TITLE_PX 36
+#define DANY2_READING_ICON_PX 44
 #define DANY2_UNIT_TEMPERATURE_PX 48
 #define DANY2_UNIT_HUMIDITY_PX 48
 #define DANY2_UNIT_CO2_PX 42

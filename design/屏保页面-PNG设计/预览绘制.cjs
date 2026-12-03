@@ -87,8 +87,8 @@ for (const color of [...new Set(Object.values(colorStandard.groups).flatMap(grou
   definitions += `<linearGradient id="bar${color.slice(1)}" x1="0" y1="0" x2="0" y2="1"><stop stop-color="${color}"/><stop offset="1" stop-color="${color}" stop-opacity="0.84"/></linearGradient>`;
 }
 let body = '<rect width="502" height="410" fill="#000000"/>';
-body += text('10:30', 64, 39, 28, '#F5F7F8', 400);
-body += text('24 HOURS', 438, 39, 28, '#F5F7F8', 400, 'end');
+body += text('10:30', 64, 35, 28, '#F5F7F8', 400);
+body += text('24 HOURS', 438, 35, 28, '#F5F7F8', 400, 'end');
 body += '<path d="M26 58 H476" stroke="url(#separator)" stroke-width="0.7"/>';
 const displayOrder = [0, 1, 4, 2, 3];
 displayOrder.forEach((sourceIndex, index) => {

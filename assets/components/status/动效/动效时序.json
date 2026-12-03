@@ -1,5 +1,5 @@
 {
-  "revision": "2026-11-30",
+  "revision": "2026-12-04",
   "wifi": {
     "cycleMs": 1800,
     "stages": [
@@ -60,12 +60,13 @@
       "动效/1x/wifi-arc-3.png"
     ],
     "position": [
-      59,
-      5,
+      340,
+      8,
       40,
       32
     ],
-    "easing": "smoothstep(t)=t*t*(3-2*t)"
+    "easing": "smoothstep(t)=t*t*(3-2*t)",
+    "artworkNote": "All base/signal PNGs and3 arc masks share the same76.5% artwork transform; positions and canvases unchanged."
   },
   "bluetooth": {
     "cycleMs": 1200,
@@ -82,39 +83,46 @@
           500,
           600
         ],
-        "opacity": "1 to 0.2, smoothstep"
+        "opacity": "1 to0, smoothstep"
       },
       {
         "rangeMs": [
           600,
           1100
         ],
-        "opacity": 0.2
+        "opacity": 0
       },
       {
         "rangeMs": [
           1100,
           1200
         ],
-        "opacity": "0.2 to 1, smoothstep"
+        "opacity": "0 to1, smoothstep"
       }
     ],
     "position": [
-      106,
-      5,
+      322,
+      8,
       21,
       32
     ],
-    "asset": "Bluetooth/1x/bluetooth.png"
+    "asset": "Bluetooth/1x/bluetooth.png",
+    "artworkNote": "PNG artwork reduced23.5% in place; no runtime scale needed.",
+    "defaultVisible": false,
+    "defaultOpacity": 0,
+    "showWhen": "actual bluetoothWorking flag is true",
+    "workingBehavior": "blink; never a steady connected state",
+    "idleBehavior": "hide immediately; retain slot position",
+    "snapshot": "not working; hidden"
   },
   "events": {
     "wifi.connecting": "start wave cycle",
     "wifi.connected": "stop immediately; show static actual signal strength",
     "wifi.failed": "stop; show actual offline state and mapped error page",
-    "bluetooth.discoverable_or_pairing": "blink",
-    "bluetooth.connected": "solid white",
-    "bluetooth.disabled": "hide",
-    "bluetooth.enabled_not_discoverable_or_connected": "static 20% opacity"
+    "bluetooth.working": "blink until actual working flag becomes false",
+    "bluetooth.idle": "hide immediately; stop animation",
+    "bluetooth.connected": "connection alone does not make the icon visible; use actual working flag",
+    "bluetooth.disabled": "hide immediately"
   },
   "notes": [
     "State comes from actual radio/protocol events, not app binding alone.",
@@ -125,7 +133,7 @@
   "battery": {
     "method": "program-drawn fill, no lightning icon",
     "x": 390.6,
-    "y": 15.6,
+    "y": 18.6,
     "width": 30.4,
     "height": 12.8,
     "radius": 1.28,
