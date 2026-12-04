@@ -78,11 +78,11 @@
       "chart": {
         "baseline": 394,
         "barWidth": 13,
-        "barStep": 16.869565217391305,
+        "barStep": 15.965217391304348,
         "topRadius": 3,
         "averageCount": 1,
-        "firstBarX": 48,
-        "gap": 3.8695652173913047,
+        "firstBarX": 58.4,
+        "gap": 2.965217391304348,
         "meanLine": {
           "x1": 18,
           "x2": 484,
@@ -91,7 +91,9 @@
             4.5,
             4
           ]
-        }
+        },
+        "lastBarX": 425.6,
+        "rightEdge": 438.6
       },
       "rating": {
         "x": 462,
@@ -201,11 +203,11 @@
       "chart": {
         "baseline": 394,
         "barWidth": 13,
-        "barStep": 16.869565217391305,
+        "barStep": 15.965217391304348,
         "topRadius": 3,
         "averageCount": 1,
-        "firstBarX": 48,
-        "gap": 3.8695652173913047,
+        "firstBarX": 58.4,
+        "gap": 2.965217391304348,
         "meanLine": {
           "x1": 18,
           "x2": 484,
@@ -214,7 +216,9 @@
             4.5,
             4
           ]
-        }
+        },
+        "lastBarX": 425.6,
+        "rightEdge": 438.6
       },
       "rating": {
         "x": 462,

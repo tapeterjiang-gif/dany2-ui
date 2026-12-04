@@ -5,14 +5,17 @@
   },
   "baselineY": 394,
   "groupCount": 24,
-  "groupStep": 16.869565217391305,
+  "groupStep": 15.965217391304348,
   "single": {
     "file": "single-bar-top-cap.png",
     "width": 13,
     "height": 3,
     "radius": 3,
-    "x": "48 + i*(18 - 26/23)",
-    "y": "394 - h"
+    "x": "58.4 + i*(367.2/23)",
+    "y": "394 - h",
+    "firstX": 58.4,
+    "lastX": 425.6,
+    "rightEdge": 438.6
   },
   "double": {
     "file": "double-bar-top-cap.png",
@@ -36,9 +39,10 @@
     ]
   },
   "horizontalInset": {
-    "eachSide": 13,
+    "eachSide": 23.4,
     "barWidthUnchanged": 13,
-    "gap": 3.8695652173913047,
-    "scope": "bars only"
+    "gap": 2.965217391304348,
+    "scope": "bars only; average line unchanged",
+    "lastAdditionalEachSide": 10.4
   }
 }
