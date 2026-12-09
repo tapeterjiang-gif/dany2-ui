@@ -1,0 +1,19 @@
+{
+  "updated": "2026-12-10",
+  "source": "https://tapeterjiang-gif.github.io/environment_rating/design.html#icon-resources",
+  "icons": {
+    "temperature": {
+      "source": "https://tapeterjiang-gif.github.io/environment_rating/assets/icons/dany2/temperature.svg",
+      "sha256": "15c9f89c667495a5bd913b0858271a65641c0ba71816a0e8b60436090c5804fc"
+    },
+    "humidity": {
+      "source": "https://tapeterjiang-gif.github.io/environment_rating/assets/icons/dany2/humidity.svg",
+      "sha256": "6fa84e96d8ec72a4fecb44a54896c826e7f01a60d83bb951b571e1d365f66ebe"
+    },
+    "co2": {
+      "source": "https://tapeterjiang-gif.github.io/environment_rating/assets/icons/material/air.svg",
+      "sha256": "39eb49047fa8cc87b23ea6236ed84a8e3462c91834222d3f44b54cd1c55e0b7c"
+    }
+  },
+  "delivery": "PNG 1x/4x; internal geometry in 指标图标.cjs; keep main CO2 text title and screensaver CO2 caption"
+}

@@ -43,12 +43,18 @@
         "y": 76,
         "width": 36,
         "height": 40,
-        "visibleLeftX": 55.25,
         "colorRule": "grade color of current reading",
-        "appearance": "thermometer with wavy marks",
-        "visualWidth": 30,
+        "appearance": "standard thermometer with three straight ticks",
         "alignment": "visible alpha bottom aligned with reading glyph bottom",
-        "visibleBottomY": 114.5
+        "visibleBottomY": 114.5,
+        "sourceVersion": "2026-12-10",
+        "visibleBounds": [
+          5.25,
+          4.5,
+          27.25,
+          38.5
+        ],
+        "visibleLeftX": 59.25
       },
       "reading": {
         "x": 112,
@@ -88,12 +94,18 @@
         "y": 151.25,
         "width": 36,
         "height": 40,
-        "visibleLeftX": 55.25,
         "colorRule": "grade color of current reading",
-        "appearance": "outlined droplet with steam",
-        "visualWidth": 30,
+        "appearance": "standard outlined droplet and three vertical steam lines",
         "alignment": "visible alpha bottom aligned with reading glyph bottom",
-        "visibleBottomY": 182.5
+        "visibleBottomY": 182.5,
+        "sourceVersion": "2026-12-10",
+        "visibleBounds": [
+          1.25,
+          10.5,
+          31.25,
+          31.25
+        ],
+        "visibleLeftX": 55.25
       },
       "reading": {
         "x": 112,
@@ -133,10 +145,8 @@
         "y": 217.75,
         "width": 36,
         "height": 40,
-        "visibleLeftX": 55.25,
         "colorRule": "grade color of current reading",
-        "appearance": "small air symbol above large centered CO2 caption",
-        "visualWidth": 30,
+        "appearance": "updated Material air above CO2 caption",
         "alignment": "visible alpha bottom aligned with reading glyph bottom",
         "visibleBottomY": 250.5,
         "caption": "CO2",
@@ -148,11 +158,19 @@
         "captionCenterX": 70.25,
         "captionIncludedInPng": true,
         "graphic": {
-          "localX": 6.25,
+          "localX": 7.708282,
           "localY": 5,
-          "width": 20,
+          "width": 17.083436,
           "height": 14.28
-        }
+        },
+        "sourceVersion": "2026-12-10",
+        "visibleBounds": [
+          2.5,
+          5.0,
+          30.0,
+          32.75
+        ],
+        "visibleLeftX": 56.5
       },
       "reading": {
         "x": 112,
@@ -362,5 +380,6 @@
     "source": "https://tapeterjiang-gif.github.io/environment_rating/indicators.html",
     "roles": "graph colors for bars, mean lines and colored icons; white readings unchanged",
     "version": "2026-11-29-reference-update2"
-  }
+  },
+  "iconSource": "图标来源.json"
 }

@@ -22,7 +22,8 @@ cases=json.loads((r/'屏保读数排版-四种效果图/效果图说明.json').r
 for i,c in enumerate(cases):
  x=20+i%2*522;y=12+i//2*460;dr.text((x,y),c['title'],font=font,fill='#26352D');board.paste(Image.open(r/'屏保读数排版-四种效果图'/f"{c['file']}-502x410.png").convert('RGB'),(x,y+42))
 board.save(r/'屏保读数排版-四种效果图/四种读数排版-对比组图.png')
-for folder,key in [('评级指示器-PNG切图包','ratings'),('屏保页面-PNG设计','screensaver'),('趋势图-程序绘制资源','trend'),('读数标题图标-PNG切图','reading-icons'),('状态栏图标-PNG切图包','status')]:subprocess.run(['rsync','-a','--delete','--delete',str(r/folder)+'/',str(a/'components'/key)+'/'],check=True)
+board.save(a/'screensaver-states/overview.png')
+for folder,key in [('评级指示器-PNG切图包','ratings'),('屏保页面-PNG设计','screensaver'),('趋势图-程序绘制资源','trend'),('读数标题图标-PNG切图','reading-icons'),('状态栏图标-PNG切图包','status')]:subprocess.run(['rsync','-a','--delete',str(r/folder)+'/',str(a/'components'/key)+'/'],check=True)
 for file in ['颜色与分档.json','rating-colors.js']:shutil.copyfile(r/'评级颜色标准'/file,a/'components/ratings'/file)
 shutil.copyfile(r/'读数区-布局定稿.json',a/'components/reading-icons/读数区-布局定稿.json')
 folderpacks={'Dany2-恢复出厂设置-UI与实现.zip':'开关机页面-PNG设计/恢复出厂设置','temperature-PNG-assets.zip':'温度页面-PNG定稿','humidity-PNG-assets.zip':'相对湿度页面-PNG定稿','co2-PNG-assets.zip':'CO2页面-PNG定稿','matter-PNG-assets.zip':'Matter配置页面-PNG设计','Dany2-字体与文字-开发规格.zip':'字体与文字-开发规格','Dany2-开源字体资源.zip':'开源字体资源','Dany2-趋势图-程序绘制资源.zip':'趋势图-程序绘制资源','Dany2-状态栏图标-PNG切图包.zip':'状态栏图标-PNG切图包','Dany2-开关机页面-PNG资源.zip':'开关机页面-PNG设计','Dany2-三种连接异常-PNG与指南.zip':'连接异常-页面与指南','Dany2-配置异常-统一PNG与指南.zip':'配置异常-统一页面与指南','Dany2-屏保-四种读数效果图-PNG.zip':'屏保读数排版-四种效果图','Dany2-屏保-开发交付包.zip':'屏保页面-PNG设计','Dany2-读数标题图标-PNG切图.zip':'读数标题图标-PNG切图','Dany2-配置旋转等待-切图与指南.zip':'配置等待动效','Dany2-评级颜色标准与实现.zip':'评级颜色标准'}

@@ -15,7 +15,13 @@
       "color": "#FFFFFF",
       "meaning": "temperature",
       "visibleCenterY": 124,
-      "opticalOffsetY": -6
+      "opticalOffsetY": -6,
+      "visibleBounds": [
+        9.0,
+        2.0,
+        35.0,
+        42.0
+      ]
     },
     {
       "metric": "humidity",
@@ -26,9 +32,15 @@
       "height": 44,
       "alignment": "same x anchor as unit; update x when unit moves",
       "color": "#FFFFFF",
-      "meaning": "relative humidity; droplet and three vertical steam lines",
+      "meaning": "standard outlined droplet with three vertical steam lines",
       "visibleCenterY": 124,
-      "opticalOffsetY": -6
+      "opticalOffsetY": -6,
+      "visibleBounds": [
+        2.0,
+        8.25,
+        42.0,
+        35.75
+      ]
     }
   ],
   "scale4x": 4,
@@ -43,5 +55,7 @@
     "textVisibleCenterY": 130,
     "iconVisibleCenterY": 124,
     "iconOpticalOffsetY": -6
-  }
+  },
+  "sourceVersion": "2026-12-10",
+  "source": "图标来源.json"
 }
