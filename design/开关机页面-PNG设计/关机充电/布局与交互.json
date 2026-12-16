@@ -1,0 +1,65 @@
+{
+  "version": "2026-12-16",
+  "canvas": {
+    "width": 502,
+    "height": 410,
+    "radius": 82,
+    "background": "#000000",
+    "statusBar": false
+  },
+  "batteryFrame": {
+    "asset": "切图/1x/battery-frame.png",
+    "x": 175,
+    "y": 146,
+    "width": 152,
+    "height": 72
+  },
+  "fill": {
+    "x": 183,
+    "y": 154,
+    "maxWidth": 126,
+    "height": 56,
+    "radius": 9,
+    "color": "#22C55E",
+    "clip": "fixed rounded rectangle; draw static current-level rectangle inside it"
+  },
+  "motion": {
+    "enabled": false,
+    "fillRatio": "actualLevel / 100",
+    "update": "immediately when actual battery level or full flag changes",
+    "full": "green full fill; percentage 100%; no caption",
+    "unknownLevel": "empty frame and —%; wait for valid level"
+  },
+  "interaction": {
+    "input": "top touch bar only; screen has no touch",
+    "entry": "USB connected while powered off, or shutdown while USB remains connected",
+    "wake": "touch-bar tap wakes this charging page while powered off and connected",
+    "sleep": "follow firmware charging-display timeout; no automatic power-on",
+    "liveUpdates": "battery percentage and full/charging flags come from firmware, never inferred from elapsed time"
+  },
+  "examples": [
+    10,
+    75,
+    100
+  ],
+  "note": "Static battery and percentage only; no animations or status caption. Device draws current fill/percentage and overlays frame PNG.",
+  "text": {
+    "percentage": true,
+    "caption": false
+  },
+  "readout": {
+    "text": "actualLevel + %",
+    "centerX": 251,
+    "baseline": 263,
+    "size": 40,
+    "font": "Roboto SemiBold",
+    "color": "#F5F7F8"
+  },
+  "composition": {
+    "center": [
+      251,
+      205
+    ],
+    "alignment": "battery and percentage centered as one group"
+  }
+}

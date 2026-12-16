@@ -1,0 +1,10 @@
+{
+  "version":"2026-12-16",
+  "canvas":{"width":502,"height":410,"radius":82,"background":"#000000","statusBar":false},
+  "scope":"Reset-in-progress screen only. Entry, reset semantics and completion are supplied by firmware; this design does not define a new gesture or calibration procedure.",
+  "ring":{"asset":"切图/1x/reset-ring.png","x":195,"y":106,"width":112,"height":112,"center":[251,162],"stroke":3,"color":"#F5F7F8","arrow":"open line chevron"},
+  "mark":{"asset":"切图/1x/co2-mark.png","x":219,"y":130,"width":64,"height":64,"text":"CO2","font":"Roboto SemiBold","size":28,"rotates":false},
+  "text":[{"value":"Resetting CO2","centerX":251,"baseline":260,"size":30,"font":"Roboto SemiBold","color":"#F5F7F8"},{"value":"正在重置 CO2","centerX":251,"baseline":304,"size":30,"font":"Noto Sans CJK SC Regular","color":"#F5F7F8"}],
+  "motion":{"durationMs":2400,"direction":"clockwise","easing":"linear","target":"ring only","stop":"actual reset completion or failure event","fakeProgress":false,"countdown":false},
+  "delivery":{"native":"CO2重置-502x410.png","highResolution":"CO2重置-4x.png","stillLayer":"CO2重置-静止层-4x.png","scales":[1,4]}
+}
