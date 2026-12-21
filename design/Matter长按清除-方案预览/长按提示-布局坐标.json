@@ -6,66 +6,79 @@
     "chineseSize": 26,
     "visualCenter": [
       251,
-      228
+      239
     ],
     "boundsY": [
-      108.0,
-      348.25
+      108,
+      370
     ],
     "appIcon": [
-      58,
-      110,
+      95,
+      108,
       76,
       76
     ],
     "stateIcon": [
-      166,
-      110,
-      76,
-      76
+      160,
+      155,
+      36,
+      36
     ],
     "statusEnglish": {
       "size": 24,
       "weight": 600,
-      "x": 260,
+      "x": 221,
       "baselines": [
-        126,
-        156
-      ]
+        138
+      ],
+      "text": "Added to Matter"
     },
     "statusChinese": {
       "size": 26,
-      "x": 260,
-      "baseline": 190
+      "x": 221,
+      "baseline": 176,
+      "text": "已添加至 Matter"
     },
     "centerX": 251,
     "color": "#BCC8C0",
     "lines": [
       {
-        "text": "If you need to add again,",
-        "baseline": 246,
+        "text": "To add again, hold the top bar",
+        "baseline": 258,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
-        "text": "hold the top bar 6s to reset.",
-        "baseline": 276,
+        "text": "for 6s to clear current settings.",
+        "baseline": 290,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
-        "text": "如需重新添加至 Matter 网络，",
-        "baseline": 316,
+        "text": "如需重新添加，长按触摸条",
+        "baseline": 333,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       },
       {
-        "text": "长按触摸条 6 秒清除设置。",
-        "baseline": 346,
+        "text": "6 秒即可清除当前配置信息。",
+        "baseline": 367,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       }
-    ]
+    ],
+    "badgeBorder": {
+      "width": 3,
+      "color": "#000000"
+    },
+    "alignment": "品牌图标与标题整体居中，标题按可见字形左对齐，长按提示每行按可见字形居中。",
+    "divider": {
+      "x": 101,
+      "y": 218,
+      "width": 300,
+      "height": 1,
+      "color": "#343839"
+    }
   },
   {
     "protocol": "matter",
@@ -74,66 +87,79 @@
     "chineseSize": 26,
     "visualCenter": [
       251,
-      228
+      239
     ],
     "boundsY": [
-      108.0,
-      348.25
+      108,
+      370
     ],
     "appIcon": [
-      58,
-      110,
+      63,
+      108,
       76,
       76
     ],
     "stateIcon": [
-      166,
-      110,
-      76,
-      76
+      128,
+      155,
+      36,
+      36
     ],
     "statusEnglish": {
       "size": 24,
       "weight": 600,
-      "x": 260,
+      "x": 189,
       "baselines": [
-        126,
-        156
-      ]
+        138
+      ],
+      "text": "Can’t connect to Matter"
     },
     "statusChinese": {
       "size": 26,
-      "x": 260,
-      "baseline": 190
+      "x": 189,
+      "baseline": 176,
+      "text": "无法连接至 Matter"
     },
     "centerX": 251,
     "color": "#BCC8C0",
     "lines": [
       {
-        "text": "If you need to add again,",
-        "baseline": 246,
+        "text": "To add again, hold the top bar",
+        "baseline": 258,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
-        "text": "hold the top bar 6s to reset.",
-        "baseline": 276,
+        "text": "for 6s to clear current settings.",
+        "baseline": 290,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
-        "text": "如需重新添加至 Matter 网络，",
-        "baseline": 316,
+        "text": "如需重新添加，长按触摸条",
+        "baseline": 333,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       },
       {
-        "text": "长按触摸条 6 秒清除设置。",
-        "baseline": 346,
+        "text": "6 秒即可清除当前配置信息。",
+        "baseline": 367,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       }
-    ]
+    ],
+    "divider": {
+      "x": 101,
+      "y": 218,
+      "width": 300,
+      "height": 1,
+      "color": "#343839"
+    },
+    "badgeBorder": {
+      "width": 3,
+      "color": "#000000"
+    },
+    "alignment": "品牌图标与标题整体居中，标题按可见字形左对齐，长按提示每行按可见字形居中。"
   },
   {
     "protocol": "matter",
