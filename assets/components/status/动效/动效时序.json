@@ -1,5 +1,5 @@
 {
-  "revision": "status-bar-down-1px",
+  "revision": "snow2-wifi-26",
   "wifi": {
     "cycleMs": 1800,
     "stages": [
@@ -60,13 +60,13 @@
       "动效/1x/wifi-arc-3.png"
     ],
     "position": [
-      340,
-      9,
-      40,
-      32
+      347,
+      15,
+      26,
+      22
     ],
     "easing": "smoothstep(t)=t*t*(3-2*t)",
-    "artworkNote": "All base/signal PNGs and3 arc masks share the same76.5% artwork transform; positions and canvases unchanged."
+    "artworkNote": "Snow 2: lower sector, middle arc, outer arc. Draw at native size."
   },
   "bluetooth": {
     "cycleMs": 1200,

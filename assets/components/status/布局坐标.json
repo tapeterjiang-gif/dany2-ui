@@ -16,7 +16,17 @@
       "3=强"
     ],
     "inactiveColor": "#333840",
-    "activeColor": "#FFFFFF"
+    "activeColor": "#FFFFFF",
+    "source": "https://tapeterjiang-gif.github.io/snow2-ui/ui-guide/lvgl-home/assets/svg/wifi.svg",
+    "center": [
+      360,
+      26
+    ],
+    "layers": [
+      "底部扇形",
+      "中弧",
+      "外弧"
+    ]
   },
   "batteryFill": {
     "relativeToSlice": {
@@ -40,89 +50,89 @@
     {
       "name": "wifi-signal-0",
       "group": "Wi-Fi",
-      "x": 340,
-      "y": 9,
-      "width": 40,
-      "height": 32,
+      "x": 347,
+      "y": 15,
+      "width": 26,
+      "height": 22,
       "artworkTransform": {
-        "scale": 0.765,
+        "scale": 1,
         "pivot": [
-          19.5,
-          17
+          13,
+          11
         ],
         "includedInPng": true
       },
       "visibleAlphaBounds": [
-        5.5,
-        6.25,
-        33.5,
-        27.75
+        0.25,
+        1.75,
+        25.75,
+        20.25
       ]
     },
     {
       "name": "wifi-signal-1",
       "group": "Wi-Fi",
-      "x": 340,
-      "y": 9,
-      "width": 40,
-      "height": 32,
+      "x": 347,
+      "y": 15,
+      "width": 26,
+      "height": 22,
       "artworkTransform": {
-        "scale": 0.765,
+        "scale": 1,
         "pivot": [
-          19.5,
-          17
+          13,
+          11
         ],
         "includedInPng": true
       },
       "visibleAlphaBounds": [
-        5.5,
-        6.25,
-        33.5,
-        27.75
+        0.25,
+        1.75,
+        25.75,
+        20.25
       ]
     },
     {
       "name": "wifi-signal-2",
       "group": "Wi-Fi",
-      "x": 340,
-      "y": 9,
-      "width": 40,
-      "height": 32,
+      "x": 347,
+      "y": 15,
+      "width": 26,
+      "height": 22,
       "artworkTransform": {
-        "scale": 0.765,
+        "scale": 1,
         "pivot": [
-          19.5,
-          17
+          13,
+          11
         ],
         "includedInPng": true
       },
       "visibleAlphaBounds": [
-        5.5,
-        6.25,
-        33.5,
-        27.75
+        0.25,
+        1.75,
+        25.75,
+        20.25
       ]
     },
     {
       "name": "wifi-signal-3",
       "group": "Wi-Fi",
-      "x": 340,
-      "y": 9,
-      "width": 40,
-      "height": 32,
+      "x": 347,
+      "y": 15,
+      "width": 26,
+      "height": 22,
       "artworkTransform": {
-        "scale": 0.765,
+        "scale": 1,
         "pivot": [
-          19.5,
-          17
+          13,
+          11
         ],
         "includedInPng": true
       },
       "visibleAlphaBounds": [
-        5.5,
-        6.25,
-        33.5,
-        27.75
+        0.25,
+        1.75,
+        25.75,
+        20.25
       ]
     },
     {
@@ -159,7 +169,7 @@
       "height": 30
     }
   ],
-  "revision": "status-bar-down-1px",
+  "revision": "snow2-wifi-26",
   "outerAnchors": {
     "left": 64,
     "right": 433,
@@ -232,13 +242,13 @@
     "battery"
   ],
   "timeTransition": "Clock remains on a fixed separate layer during monitoring/screensaver enter and wake transitions.",
-  "radioArtworkScale": 0.765,
-  "radioScaleNote": "PNG artwork is already76.5% of pre-reduction size. Canvas and anchors unchanged; do not scale again at runtime.",
+  "radioArtworkScale": 1,
+  "radioScaleNote": "Draw PNGs at native size. Wi-Fi 26x22, Bluetooth 21x32.",
   "radioPair": {
     "bluetoothCanvasX": 322,
-    "wifiCanvasX": 340,
-    "meanIconCenterX": 346,
-    "canvasCenterX": 351,
+    "wifiCanvasX": 347,
+    "meanIconCenterX": 346.25,
+    "canvasCenterX": 347.5,
     "gapReductionPx": 14,
     "lastBluetoothTranslationPx": 6,
     "lastWifiTranslationPx": 0
