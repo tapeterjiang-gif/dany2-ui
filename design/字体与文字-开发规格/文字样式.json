@@ -19,7 +19,7 @@
       "size": 28,
       "weight": 400,
       "x": 64,
-      "baseline": 35,
+      "baseline": 36,
       "example": "10:30",
       "color": "#F5F7F8",
       "anchor": "left",
@@ -162,32 +162,48 @@
       "id": "trend_duration",
       "label": "趋势时长",
       "font": "Roboto",
-      "size": 18,
+      "size": 24,
       "weight": 400,
       "x": 479,
-      "baseline": 290,
+      "baseline": 289.94140625,
       "example": "24 Hours",
       "color": "#FFFFFF",
       "anchor": "right",
-      "tracking": 0
+      "tracking": 0,
+      "visibleBottom": 290.17578125
     },
     {
       "id": "trend_average",
       "label": "平均值",
       "font": "Roboto",
-      "size": 18,
+      "size": 24,
       "weight": 400,
       "x": 23,
-      "baseline": 290,
-      "example": "AVG 10 / 24 μg/m³",
+      "baseline": "visibleBottom + minGlyphY(actualText) * 24 / fontUnitsPerEm",
+      "example": "AVG 931 ppm",
       "color": "#FFFFFF",
       "anchor": "left",
       "tracking": 0,
       "variants": {
         "temperature": "AVG 24.2°C",
         "humidity": "AVG 52%RH",
-        "co2": "AVG 1500 ppm",
-        "pm": "AVG 10 / 24 μg/m³"
+        "co2": "AVG 931 ppm",
+        "pm25": "AVG 10 μg/m³",
+        "pm10": "AVG 24 μg/m³"
+      },
+      "visibleBottomByMetric": {
+        "temperature": 290.17578125,
+        "humidity": 290.1845703125,
+        "co2": 293.65625,
+        "pm25": 293.7529296875,
+        "pm10": 293.7529296875
+      },
+      "referenceBaselines": {
+        "temperature": 289.94140625,
+        "humidity": 289.9384765625,
+        "co2": 288.78125,
+        "pm25": 288.7490234375,
+        "pm10": 288.7490234375
       }
     },
     {
@@ -224,15 +240,13 @@
       "weight": 400,
       "x": 221,
       "baseline": [
-        113,
-        142,
-        171,
-        200,
-        229
+        127.837,
+        156.837,
+        185.837,
+        214.837
       ],
       "example": [
-        "Scan with the Qingping",
-        "app or a Matter-",
+        "Scan with a Matter-",
         "compatible app, such as",
         "Apple Home or Google",
         "Home, to add this device."
@@ -250,16 +264,16 @@
       "weight": 400,
       "x": 221,
       "baseline": [
-        270,
-        299,
-        328,
-        357
+        255.837,
+        284.837,
+        313.837,
+        342.837
       ],
       "example": [
-        "使用青萍 App 或支持",
-        "Matter 的 App（如",
-        "Apple Home、Google",
-        "Home）扫码添加设备。"
+        "使用支持 Matter 的 App",
+        "（如 Apple Home、",
+        "Google Home）",
+        "扫码添加设备。"
       ],
       "color": "#FFFFFF",
       "anchor": "left",

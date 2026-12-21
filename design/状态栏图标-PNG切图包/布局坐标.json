@@ -28,7 +28,7 @@
     },
     "relativeToScreen": {
       "x": 390.6,
-      "y": 18.6,
+      "y": 19.6,
       "maxWidth": 30.4,
       "height": 12.8
     },
@@ -41,7 +41,7 @@
       "name": "wifi-signal-0",
       "group": "Wi-Fi",
       "x": 340,
-      "y": 8,
+      "y": 9,
       "width": 40,
       "height": 32,
       "artworkTransform": {
@@ -63,7 +63,7 @@
       "name": "wifi-signal-1",
       "group": "Wi-Fi",
       "x": 340,
-      "y": 8,
+      "y": 9,
       "width": 40,
       "height": 32,
       "artworkTransform": {
@@ -85,7 +85,7 @@
       "name": "wifi-signal-2",
       "group": "Wi-Fi",
       "x": 340,
-      "y": 8,
+      "y": 9,
       "width": 40,
       "height": 32,
       "artworkTransform": {
@@ -107,7 +107,7 @@
       "name": "wifi-signal-3",
       "group": "Wi-Fi",
       "x": 340,
-      "y": 8,
+      "y": 9,
       "width": 40,
       "height": 32,
       "artworkTransform": {
@@ -129,7 +129,7 @@
       "name": "bluetooth",
       "group": "Bluetooth",
       "x": 322,
-      "y": 8,
+      "y": 9,
       "width": 21,
       "height": 32,
       "artworkTransform": {
@@ -154,12 +154,12 @@
       "name": "battery-empty",
       "group": "Battery",
       "x": 383,
-      "y": 10,
+      "y": 11,
       "width": 50,
       "height": 30
     }
   ],
-  "revision": "2026-12-04 / relaxed18px pagination spacing",
+  "revision": "status-bar-down-1px",
   "outerAnchors": {
     "left": 64,
     "right": 433,
@@ -169,7 +169,7 @@
     "font": "Roboto Regular",
     "size": 28,
     "x": 64,
-    "baseline": 35,
+    "baseline": 36,
     "color": "#F5F7F8"
   },
   "pagination": {
@@ -182,7 +182,7 @@
       287,
       305
     ],
-    "centerY": 25,
+    "centerY": 26,
     "dotDiameter": 7,
     "activeWidth": 14,
     "activeHeight": 7,
@@ -191,22 +191,22 @@
     "pageCount": 7,
     "webOverlay": {
       "x": 181.6,
-      "y": 13.1,
+      "y": 14.1,
       "scale": 1.4,
       "width": 96,
       "height": 18
     }
   },
   "alignment": {
-    "visibleCenterY": 25,
+    "visibleCenterY": 26,
     "paginationCenterX": 251,
-    "note": "Time at x64/baseline35, common with screensaver. Other status elements centered near y25."
+    "note": "Time x64/baseline36 matches screensaver; other status elements centered near y26."
   },
   "batteryScale": 1.6,
   "batteryCharging": {
     "method": "program-drawn fill, no lightning icon",
     "x": 390.6,
-    "y": 18.6,
+    "y": 19.6,
     "width": 30.4,
     "height": 12.8,
     "radius": 1.28,
@@ -251,5 +251,9 @@
     "cycleMs": 1200,
     "idleBehavior": "hide immediately; retain slot position",
     "snapshot": "not working; hidden"
+  },
+  "offsetFromPrevious": {
+    "x": 0,
+    "y": 1
   }
 }

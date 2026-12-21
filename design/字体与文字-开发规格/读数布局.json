@@ -90,10 +90,10 @@
   "runtime": "Readings/rating visible bottoms remain y220.36px text titles center130;44px title icons top102/center124,6px optical correction. Units baseline210; title/icon x shared with unit.",
   "fontSizeRule": "integer pixels, ceil computed sizes",
   "status": {
-    "visibleCenterY": 25,
+    "visibleCenterY": 26,
     "time": {
       "x": 64,
-      "baseline": 35,
+      "baseline": 36,
       "size": 28,
       "color": "#F5F7F8"
     },
@@ -106,12 +106,12 @@
       287,
       305
     ],
-    "paginationY": 25,
-    "paginationPitch": 16,
+    "paginationY": 26,
+    "paginationPitch": 18,
     "batteryCharging": {
       "method": "program-drawn fill, no lightning icon",
       "x": 390.6,
-      "y": 18.6,
+      "y": 19.6,
       "width": 30.4,
       "height": 12.8,
       "radius": 1.28,
@@ -198,6 +198,78 @@
       "fontSize": 168,
       "unitX": 223,
       "state": "fair"
+    }
+  },
+  "trendText": {
+    "font": "Roboto Regular",
+    "weight": 400,
+    "unitsPerEm": 2048,
+    "baselineFormula": "visibleBottom + minGlyphY(actualText) * 24 / fontUnitsPerEm",
+    "duration": {
+      "size": 24,
+      "visibleBottom": 290.17578125,
+      "baseline": 289.94140625,
+      "minGlyphY": -20,
+      "text": "24 Hours",
+      "x": 479,
+      "anchor": "right"
+    },
+    "pages": {
+      "temperature": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 290.17578125,
+          "baseline": 289.94140625,
+          "minGlyphY": -20,
+          "text": "AVG 24.2°C",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "humidity": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 290.1845703125,
+          "baseline": 289.9384765625,
+          "minGlyphY": -21,
+          "text": "AVG 52%RH",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "co2": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 293.65625,
+          "baseline": 288.78125,
+          "minGlyphY": -416,
+          "text": "AVG 931 ppm",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "pm25": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 293.7529296875,
+          "baseline": 288.7490234375,
+          "minGlyphY": -427,
+          "text": "AVG 10 μg/m³",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "pm10": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 293.7529296875,
+          "baseline": 288.7490234375,
+          "minGlyphY": -427,
+          "text": "AVG 24 μg/m³",
+          "x": 23,
+          "anchor": "left"
+        }
+      }
     }
   }
 }

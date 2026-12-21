@@ -17,7 +17,9 @@
     "x": 207,
     "y": 112,
     "width": 88,
-    "height": 88
+    "height": 88,
+    "asset": "切图/qingping-ios-icon-88.png",
+    "mark": "Q"
   },
   "english": {
     "font": "Roboto Regular",

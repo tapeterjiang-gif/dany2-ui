@@ -81,7 +81,27 @@
         "insetScope": "bars only; mean line retains full width",
         "lastInsetEachSide": 10.4,
         "lastBarX": 425.6,
-        "rightEdge": 438.6
+        "rightEdge": 438.6,
+        "text": {
+          "average": {
+            "size": 24,
+            "visibleBottom": 290.17578125,
+            "baseline": 289.94140625,
+            "minGlyphY": -20,
+            "text": "AVG 24.2°C",
+            "x": 23,
+            "anchor": "left"
+          },
+          "duration": {
+            "size": 24,
+            "visibleBottom": 290.17578125,
+            "baseline": 289.94140625,
+            "minGlyphY": -20,
+            "text": "24 Hours",
+            "x": 479,
+            "anchor": "right"
+          }
+        }
       }
     },
     {
@@ -161,7 +181,27 @@
         "insetScope": "bars only; mean line retains full width",
         "lastInsetEachSide": 10.4,
         "lastBarX": 425.6,
-        "rightEdge": 438.6
+        "rightEdge": 438.6,
+        "text": {
+          "average": {
+            "size": 24,
+            "visibleBottom": 290.1845703125,
+            "baseline": 289.9384765625,
+            "minGlyphY": -21,
+            "text": "AVG 52%RH",
+            "x": 23,
+            "anchor": "left"
+          },
+          "duration": {
+            "size": 24,
+            "visibleBottom": 290.17578125,
+            "baseline": 289.94140625,
+            "minGlyphY": -20,
+            "text": "24 Hours",
+            "x": 479,
+            "anchor": "right"
+          }
+        }
       }
     },
     {
@@ -236,7 +276,27 @@
         "insetScope": "bars only; mean line retains full width",
         "lastInsetEachSide": 10.4,
         "lastBarX": 425.6,
-        "rightEdge": 438.6
+        "rightEdge": 438.6,
+        "text": {
+          "average": {
+            "size": 24,
+            "visibleBottom": 293.65625,
+            "baseline": 288.78125,
+            "minGlyphY": -416,
+            "text": "AVG 931 ppm",
+            "x": 23,
+            "anchor": "left"
+          },
+          "duration": {
+            "size": 24,
+            "visibleBottom": 290.17578125,
+            "baseline": 289.94140625,
+            "minGlyphY": -20,
+            "text": "24 Hours",
+            "x": 479,
+            "anchor": "right"
+          }
+        }
       }
     },
     {
@@ -311,7 +371,27 @@
         "insetScope": "bars only; mean line retains full width",
         "lastInsetEachSide": 10.4,
         "lastBarX": 425.6,
-        "rightEdge": 438.6
+        "rightEdge": 438.6,
+        "text": {
+          "average": {
+            "size": 24,
+            "visibleBottom": 293.7529296875,
+            "baseline": 288.7490234375,
+            "minGlyphY": -427,
+            "text": "AVG 10 μg/m³",
+            "x": 23,
+            "anchor": "left"
+          },
+          "duration": {
+            "size": 24,
+            "visibleBottom": 290.17578125,
+            "baseline": 289.94140625,
+            "minGlyphY": -20,
+            "text": "24 Hours",
+            "x": 479,
+            "anchor": "right"
+          }
+        }
       }
     },
     {
@@ -386,7 +466,27 @@
         "insetScope": "bars only; mean line retains full width",
         "lastInsetEachSide": 10.4,
         "lastBarX": 425.6,
-        "rightEdge": 438.6
+        "rightEdge": 438.6,
+        "text": {
+          "average": {
+            "size": 24,
+            "visibleBottom": 293.7529296875,
+            "baseline": 288.7490234375,
+            "minGlyphY": -427,
+            "text": "AVG 24 μg/m³",
+            "x": 23,
+            "anchor": "left"
+          },
+          "duration": {
+            "size": 24,
+            "visibleBottom": 290.17578125,
+            "baseline": 289.94140625,
+            "minGlyphY": -20,
+            "text": "24 Hours",
+            "x": 479,
+            "anchor": "right"
+          }
+        }
       }
     }
   ],
@@ -419,5 +519,77 @@
     "inactiveRating": "state, opacity.78",
     "activeRatingAndCharts": "graph, exact hex; no custom tint",
     "version": "2026-11-29-reference-update2"
+  },
+  "trendText": {
+    "font": "Roboto Regular",
+    "weight": 400,
+    "unitsPerEm": 2048,
+    "baselineFormula": "visibleBottom + minGlyphY(actualText) * 24 / fontUnitsPerEm",
+    "duration": {
+      "size": 24,
+      "visibleBottom": 290.17578125,
+      "baseline": 289.94140625,
+      "minGlyphY": -20,
+      "text": "24 Hours",
+      "x": 479,
+      "anchor": "right"
+    },
+    "pages": {
+      "temperature": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 290.17578125,
+          "baseline": 289.94140625,
+          "minGlyphY": -20,
+          "text": "AVG 24.2°C",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "humidity": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 290.1845703125,
+          "baseline": 289.9384765625,
+          "minGlyphY": -21,
+          "text": "AVG 52%RH",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "co2": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 293.65625,
+          "baseline": 288.78125,
+          "minGlyphY": -416,
+          "text": "AVG 931 ppm",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "pm25": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 293.7529296875,
+          "baseline": 288.7490234375,
+          "minGlyphY": -427,
+          "text": "AVG 10 μg/m³",
+          "x": 23,
+          "anchor": "left"
+        }
+      },
+      "pm10": {
+        "average": {
+          "size": 24,
+          "visibleBottom": 293.7529296875,
+          "baseline": 288.7490234375,
+          "minGlyphY": -427,
+          "text": "AVG 24 μg/m³",
+          "x": 23,
+          "anchor": "left"
+        }
+      }
+    }
   }
 }

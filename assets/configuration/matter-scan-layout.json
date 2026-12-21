@@ -26,15 +26,13 @@
     "size": 22,
     "x": 221,
     "baselines": [
-      113,
-      142,
-      171,
-      200,
-      229
+      127.837,
+      156.837,
+      185.837,
+      214.837
     ],
     "lines": [
-      "Scan with the Qingping",
-      "app or a Matter-",
+      "Scan with a Matter-",
       "compatible app, such as",
       "Apple Home or Google",
       "Home, to add this device."
@@ -44,16 +42,16 @@
     "size": 22,
     "x": 221,
     "baselines": [
-      270,
-      299,
-      328,
-      357
+      255.837,
+      284.837,
+      313.837,
+      342.837
     ],
     "lines": [
-      "使用青萍 App 或支持",
-      "Matter 的 App（如",
-      "Apple Home、Google",
-      "Home）扫码添加设备。"
+      "使用支持 Matter 的 App",
+      "（如 Apple Home、",
+      "Google Home）",
+      "扫码添加设备。"
     ]
   },
   "visualBounds": {
@@ -62,8 +60,12 @@
       344.21484375
     ],
     "right": [
-      96.5,
-      359.112
+      111.337,
+      344.663
     ]
+  },
+  "approvedCopy": {
+    "english": "Scan with a Matter-compatible app, such as Apple Home or Google Home, to add this device.",
+    "chinese": "使用支持 Matter 的 App（如 Apple Home、Google Home）扫码添加设备。"
   }
 }

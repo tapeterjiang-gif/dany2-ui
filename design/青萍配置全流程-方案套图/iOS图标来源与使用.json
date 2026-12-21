@@ -1,11 +1,13 @@
 {
   "source_page": "https://tapeterjiang-gif.github.io/qingping-brand/#ios-icons",
-  "download": "https://tapeterjiang-gif.github.io/qingping-brand/assets/ios/Qingping-iOS-Icons.zip",
-  "asset": "Qingping-iOS-Icons/Qingping-iOS-1024.png",
-  "description": "正式iOS App图标，完整Qingping字标与青蓝渐变；保留原始比例。设备侧23.5%圆角遮罩，状态布局不变。",
+  "download": "https://tapeterjiang-gif.github.io/qingping-brand/assets/icons/ios/Qingping-iOS-Icons.zip",
+  "asset": "Qingping-iOS-Icons/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+  "description": "正式Q版App图标：白色Q标志与青蓝渐变底，设备侧23.5%圆角遮罩；尺寸、坐标与呼吸光晕沿用当前定稿。",
   "sizes": [
     76,
     88
   ],
-  "updated": "2026-11-16"
+  "mark": "Q",
+  "sha256": "9b396cbaed6bea657d6c794ffc3452f494463a0d4b0bfd12289398e62458a1b6",
+  "source_file": "Qingping-iOS-官方原图-1024.png"
 }
