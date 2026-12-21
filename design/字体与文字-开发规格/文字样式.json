@@ -210,10 +210,10 @@
       "id": "matter_title",
       "label": "Matter 页面标题",
       "font": "Roboto",
-      "size": 22,
+      "size": 28,
       "weight": 600,
-      "x": 111,
-      "baseline": 128,
+      "x": 251,
+      "baseline": 111,
       "example": "Add Matter Device",
       "color": "#FFFFFF",
       "anchor": "center",
@@ -225,8 +225,8 @@
       "font": "Roboto",
       "size": 22,
       "weight": 600,
-      "x": 111,
-      "baseline": 344,
+      "x": 109,
+      "baseline": 356,
       "example": "1234-567-8901",
       "color": "#FFFFFF",
       "anchor": "center",
@@ -238,23 +238,22 @@
       "font": "Roboto",
       "size": 22,
       "weight": 400,
-      "x": 221,
+      "x": 229,
       "baseline": [
-        127.837,
-        156.837,
-        185.837,
-        214.837
+        164,
+        196,
+        228
       ],
       "example": [
-        "Scan with a Matter-",
-        "compatible app, such as",
-        "Apple Home or Google",
-        "Home, to add this device."
+        "Scan with Apple Home,",
+        "Google Home, or another",
+        "Matter-compatible app."
       ],
       "color": "#FFFFFF",
       "anchor": "left",
       "tracking": 0,
-      "line_step": 29
+      "line_step": 32,
+      "alignment": "可见字形左缘"
     },
     {
       "id": "matter_body_zh",
@@ -262,23 +261,22 @@
       "font": "Noto Sans CJK SC",
       "size": 22,
       "weight": 400,
-      "x": 221,
+      "x": 229,
       "baseline": [
-        255.837,
-        284.837,
-        313.837,
-        342.837
+        289,
+        321,
+        353
       ],
       "example": [
-        "使用支持 Matter 的 App",
-        "（如 Apple Home、",
-        "Google Home）",
-        "扫码添加设备。"
+        "使用 Apple Home、",
+        "Google Home 或其他",
+        "支持 Matter 的 App 扫码。"
       ],
       "color": "#FFFFFF",
       "anchor": "left",
       "tracking": 0,
-      "line_step": 29
+      "line_step": 32,
+      "alignment": "可见字形左缘"
     },
     {
       "id": "qingping_body_en",

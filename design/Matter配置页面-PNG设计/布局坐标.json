@@ -5,67 +5,54 @@
   ],
   "contentCenterY": 228,
   "title": {
-    "size": 22,
+    "size": 28,
     "weight": 600,
-    "centerX": 111,
-    "baseline": 128
+    "centerX": 251,
+    "baseline": 111
   },
   "qr": {
-    "x": 27,
-    "y": 150,
+    "x": 25,
+    "y": 147,
     "width": 168,
     "height": 168,
-    "note": "二维码168×168px，保持左上角(27,150)向右及向下扩展。示例37×37网格已含四周4模块静区，最近邻缩放；实机由二维码库绘制，保留完整静区。"
+    "note": "示例 37×37 网格含四周 4 模块静区。实机按配对数据生成，保留完整静区。"
   },
   "pairingCode": {
     "size": 22,
-    "centerX": 111,
-    "baseline": 344
+    "centerX": 109,
+    "baseline": 356
   },
   "english": {
     "size": 22,
-    "x": 221,
+    "x": 229,
     "baselines": [
-      127.837,
-      156.837,
-      185.837,
-      214.837
+      164,
+      196,
+      228
     ],
     "lines": [
-      "Scan with a Matter-",
-      "compatible app, such as",
-      "Apple Home or Google",
-      "Home, to add this device."
+      "Scan with Apple Home,",
+      "Google Home, or another",
+      "Matter-compatible app."
     ]
   },
   "chinese": {
     "size": 22,
-    "x": 221,
+    "x": 229,
     "baselines": [
-      255.837,
-      284.837,
-      313.837,
-      342.837
+      289,
+      321,
+      353
     ],
     "lines": [
-      "使用支持 Matter 的 App",
-      "（如 Apple Home、",
-      "Google Home）",
-      "扫码添加设备。"
+      "使用 Apple Home、",
+      "Google Home 或其他",
+      "支持 Matter 的 App 扫码。"
     ]
   },
-  "visualBounds": {
-    "left": [
-      111.5,
-      344.21484375
-    ],
-    "right": [
-      111.337,
-      344.663
-    ]
+  "copy": {
+    "english": "Scan with Apple Home, Google Home, or another Matter-compatible app.",
+    "chinese": "使用 Apple Home、Google Home 或其他支持 Matter 的 App 扫码。"
   },
-  "approvedCopy": {
-    "english": "Scan with a Matter-compatible app, such as Apple Home or Google Home, to add this device.",
-    "chinese": "使用支持 Matter 的 App（如 Apple Home、Google Home）扫码添加设备。"
-  }
+  "alignment": "标题以整屏中心 x=251 居中。二维码位于 (25,147)，尺寸 168×168px，配对码居中于 x=109。英文首行对齐二维码顶边，中文末行与配对码下沿对齐。中英文各三行，按可见字形左边缘对齐 x=229，行距为基线间隔 32px。"
 }
