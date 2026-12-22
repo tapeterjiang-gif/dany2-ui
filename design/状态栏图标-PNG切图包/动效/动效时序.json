@@ -1,5 +1,5 @@
 {
-  "revision": "snow2-wifi-26",
+  "revision": "bluetooth-26",
   "wifi": {
     "cycleMs": 1800,
     "stages": [
@@ -101,13 +101,13 @@
       }
     ],
     "position": [
-      322,
-      9,
-      21,
-      32
+      324,
+      13,
+      17,
+      26
     ],
     "asset": "Bluetooth/1x/bluetooth.png",
-    "artworkNote": "PNG artwork reduced23.5% in place; no runtime scale needed.",
+    "artworkNote": "17x26 px including transparent padding, centered at (332.5,26). Draw at native size.",
     "defaultVisible": false,
     "defaultOpacity": 0,
     "showWhen": "actual bluetoothWorking flag is true",

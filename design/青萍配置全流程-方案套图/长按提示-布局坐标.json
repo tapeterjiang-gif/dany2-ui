@@ -6,21 +6,21 @@
     "chineseSize": 26,
     "visualCenter": [
       251,
-      239
+      227
     ],
     "boundsY": [
-      108,
-      370
+      88,
+      366
     ],
     "appIcon": [
       89,
-      108,
+      88,
       76,
       76
     ],
     "stateIcon": [
       154,
-      155,
+      135,
       36,
       36
     ],
@@ -29,14 +29,14 @@
       "weight": 600,
       "x": 215,
       "baselines": [
-        138
+        118
       ],
       "text": "Added to Qingping"
     },
     "statusChinese": {
       "size": 26,
       "x": 215,
-      "baseline": 176,
+      "baseline": 156,
       "text": "已添加至青萍"
     },
     "centerX": 251,
@@ -44,25 +44,25 @@
     "lines": [
       {
         "text": "To add again, hold the top bar",
-        "baseline": 258,
+        "baseline": 250,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
         "text": "for 6s to clear current settings.",
-        "baseline": 290,
+        "baseline": 282,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
         "text": "如需重新添加，长按触摸条",
-        "baseline": 333,
+        "baseline": 329,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       },
       {
         "text": "6 秒即可清除当前配置信息。",
-        "baseline": 367,
+        "baseline": 363,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       }
@@ -74,7 +74,7 @@
     "alignment": "品牌图标与标题整体居中，标题按可见字形左对齐，长按提示每行按可见字形居中。",
     "divider": {
       "x": 101,
-      "y": 218,
+      "y": 203,
       "width": 300,
       "height": 1,
       "color": "#343839"
@@ -87,21 +87,21 @@
     "chineseSize": 26,
     "visualCenter": [
       251,
-      239
+      227
     ],
     "boundsY": [
-      108,
-      370
+      88,
+      366
     ],
     "appIcon": [
       51,
-      108,
+      88,
       76,
       76
     ],
     "stateIcon": [
       116,
-      155,
+      135,
       36,
       36
     ],
@@ -110,14 +110,14 @@
       "weight": 600,
       "x": 177,
       "baselines": [
-        138
+        118
       ],
       "text": "Can’t connect to Qingping"
     },
     "statusChinese": {
       "size": 26,
       "x": 177,
-      "baseline": 176,
+      "baseline": 156,
       "text": "无法连接至青萍"
     },
     "centerX": 251,
@@ -125,32 +125,32 @@
     "lines": [
       {
         "text": "To add again, hold the top bar",
-        "baseline": 258,
+        "baseline": 250,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
         "text": "for 6s to clear current settings.",
-        "baseline": 290,
+        "baseline": 282,
         "size": 24,
         "font": "Roboto Regular"
       },
       {
         "text": "如需重新添加，长按触摸条",
-        "baseline": 333,
+        "baseline": 329,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       },
       {
         "text": "6 秒即可清除当前配置信息。",
-        "baseline": 367,
+        "baseline": 363,
         "size": 26,
         "font": "Noto Sans CJK SC Regular"
       }
     ],
     "divider": {
       "x": 101,
-      "y": 218,
+      "y": 203,
       "width": 300,
       "height": 1,
       "color": "#343839"

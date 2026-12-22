@@ -9,13 +9,13 @@
     ],
     "appIcon": [
       51,
-      108,
+      88,
       76,
       76
     ],
     "warning": [
       116,
-      155,
+      135,
       36,
       36
     ],
@@ -24,7 +24,7 @@
       "weight": 600,
       "x": 177,
       "baselines": [
-        138
+        118
       ],
       "lines": [
         "Can’t connect to Qingping"
@@ -33,7 +33,7 @@
     "chinese": {
       "size": 26,
       "x": 177,
-      "baseline": 176,
+      "baseline": 156,
       "text": "无法连接至青萍"
     },
     "hint": {
@@ -43,25 +43,25 @@
       "lines": [
         {
           "text": "To add again, hold the top bar",
-          "baseline": 258,
+          "baseline": 250,
           "size": 24,
           "font": "Roboto Regular"
         },
         {
           "text": "for 6s to clear current settings.",
-          "baseline": 290,
+          "baseline": 282,
           "size": 24,
           "font": "Roboto Regular"
         },
         {
           "text": "如需重新添加，长按触摸条",
-          "baseline": 333,
+          "baseline": 329,
           "size": 26,
           "font": "Noto Sans CJK SC Regular"
         },
         {
           "text": "6 秒即可清除当前配置信息。",
-          "baseline": 367,
+          "baseline": 363,
           "size": 26,
           "font": "Noto Sans CJK SC Regular"
         }
@@ -72,11 +72,11 @@
     "recovery": "连接恢复后回到该方式已添加页面。保留已有配置，不自动清除，不使用15秒返回。",
     "visualCenter": [
       251,
-      239
+      227
     ],
     "divider": {
       "x": 101,
-      "y": 218,
+      "y": 203,
       "width": 300,
       "height": 1,
       "color": "#343839"
@@ -97,13 +97,13 @@
     ],
     "appIcon": [
       62,
-      108,
+      88,
       76,
       76
     ],
     "warning": [
       127,
-      155,
+      135,
       36,
       36
     ],
@@ -112,7 +112,7 @@
       "weight": 600,
       "x": 188,
       "baselines": [
-        138
+        118
       ],
       "lines": [
         "Can’t connect to Xiaomi"
@@ -121,7 +121,7 @@
     "chinese": {
       "size": 26,
       "x": 188,
-      "baseline": 176,
+      "baseline": 156,
       "text": "无法连接至米家"
     },
     "hint": {
@@ -131,25 +131,25 @@
       "lines": [
         {
           "text": "To add again, hold the top bar",
-          "baseline": 258,
+          "baseline": 250,
           "size": 24,
           "font": "Roboto Regular"
         },
         {
           "text": "for 6s to clear current settings.",
-          "baseline": 290,
+          "baseline": 282,
           "size": 24,
           "font": "Roboto Regular"
         },
         {
           "text": "如需重新添加，长按触摸条",
-          "baseline": 333,
+          "baseline": 329,
           "size": 26,
           "font": "Noto Sans CJK SC Regular"
         },
         {
           "text": "6 秒即可清除当前配置信息。",
-          "baseline": 367,
+          "baseline": 363,
           "size": 26,
           "font": "Noto Sans CJK SC Regular"
         }
@@ -160,11 +160,11 @@
     "recovery": "连接恢复后回到该方式已添加页面。保留已有配置，不自动清除，不使用15秒返回。",
     "visualCenter": [
       251,
-      239
+      227
     ],
     "divider": {
       "x": 101,
-      "y": 218,
+      "y": 203,
       "width": 300,
       "height": 1,
       "color": "#343839"
@@ -185,13 +185,13 @@
     ],
     "appIcon": [
       63,
-      108,
+      88,
       76,
       76
     ],
     "warning": [
       128,
-      155,
+      135,
       36,
       36
     ],
@@ -200,7 +200,7 @@
       "weight": 600,
       "x": 189,
       "baselines": [
-        138
+        118
       ],
       "lines": [
         "Can’t connect to Matter"
@@ -209,7 +209,7 @@
     "chinese": {
       "size": 26,
       "x": 189,
-      "baseline": 176,
+      "baseline": 156,
       "text": "无法连接至 Matter"
     },
     "hint": {
@@ -219,25 +219,25 @@
       "lines": [
         {
           "text": "To add again, hold the top bar",
-          "baseline": 258,
+          "baseline": 250,
           "size": 24,
           "font": "Roboto Regular"
         },
         {
           "text": "for 6s to clear current settings.",
-          "baseline": 290,
+          "baseline": 282,
           "size": 24,
           "font": "Roboto Regular"
         },
         {
           "text": "如需重新添加，长按触摸条",
-          "baseline": 333,
+          "baseline": 329,
           "size": 26,
           "font": "Noto Sans CJK SC Regular"
         },
         {
           "text": "6 秒即可清除当前配置信息。",
-          "baseline": 367,
+          "baseline": 363,
           "size": 26,
           "font": "Noto Sans CJK SC Regular"
         }
@@ -248,11 +248,11 @@
     "recovery": "连接恢复后回到该方式已添加页面。保留已有配置，不自动清除，不使用15秒返回。",
     "visualCenter": [
       251,
-      239
+      227
     ],
     "divider": {
       "x": 101,
-      "y": 218,
+      "y": 203,
       "width": 300,
       "height": 1,
       "color": "#343839"

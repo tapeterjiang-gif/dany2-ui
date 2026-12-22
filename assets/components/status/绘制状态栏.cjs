@@ -6,7 +6,7 @@ function renderStatus(active=2,scale=4,options={}){
  let body='<rect width="502" height="48" fill="black"/><text x="64" y="36" font-family="Roboto" font-size="28" font-weight="400" fill="#F5F7F8">10:30</text>';
  for(let i=0;i<7;i++){const x=197+i*18;body+=i===active?`<rect x="${x-7}" y="22.5" width="14" height="7" rx="3.5" fill="white"/>`:`<circle cx="${x}" cy="26" r="3.5" fill="#62616C"/>`}
  const opacity=bluetoothOpacity(options.elapsedMs,!!options.bluetoothWorking);
- if(opacity>0)body+=`<g opacity="${opacity}">${image('Bluetooth/4x/bluetooth.png',322,9,21,32)}</g>`;
+ if(opacity>0)body+=`<g opacity="${opacity}">${image('Bluetooth/4x/bluetooth.png',324,13,17,26)}</g>`;
  body+=image('Wi-Fi/4x/wifi-signal-3.png',347,15,26,22);
  body+='<rect x="390.6" y="19.6" width="22.8" height="12.8" rx="1.28" fill="#22C55E"/>';
  body+=image('Battery/4x/battery-empty.png',383,11,50,30);

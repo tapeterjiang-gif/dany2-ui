@@ -138,23 +138,23 @@
     {
       "name": "bluetooth",
       "group": "Bluetooth",
-      "x": 322,
-      "y": 9,
-      "width": 21,
-      "height": 32,
+      "x": 324,
+      "y": 13,
+      "width": 17,
+      "height": 26,
       "artworkTransform": {
-        "scale": 0.765,
+        "scale": 1,
         "pivot": [
-          10.5,
-          17.125
+          8.5,
+          13
         ],
         "includedInPng": true
       },
       "visibleAlphaBounds": [
-        4.0,
-        6.5,
-        16.75,
-        27.75
+        3.25,
+        4.25,
+        13.75,
+        21.75
       ],
       "defaultVisible": false,
       "showWhen": "bluetoothWorking == true",
@@ -169,7 +169,7 @@
       "height": 30
     }
   ],
-  "revision": "snow2-wifi-26",
+  "revision": "bluetooth-26",
   "outerAnchors": {
     "left": 64,
     "right": 433,
@@ -243,12 +243,12 @@
   ],
   "timeTransition": "Clock remains on a fixed separate layer during monitoring/screensaver enter and wake transitions.",
   "radioArtworkScale": 1,
-  "radioScaleNote": "Draw PNGs at native size. Wi-Fi 26x22, Bluetooth 21x32.",
+  "radioScaleNote": "Draw PNGs at native size. Wi-Fi 26x22, Bluetooth 17x26.",
   "radioPair": {
-    "bluetoothCanvasX": 322,
+    "bluetoothCanvasX": 324,
     "wifiCanvasX": 347,
     "meanIconCenterX": 346.25,
-    "canvasCenterX": 347.5,
+    "canvasCenterX": 348.5,
     "gapReductionPx": 14,
     "lastBluetoothTranslationPx": 6,
     "lastWifiTranslationPx": 0
